@@ -1,0 +1,11 @@
+{
+  "_fv": 66,
+  "_type": "painting",
+  "definition": {
+    "texture": "antibody_test",
+    "width": 64,
+    "height": 64,
+    "title": "Antibody",
+    "author": "EvaKrusader"
+  }
+}

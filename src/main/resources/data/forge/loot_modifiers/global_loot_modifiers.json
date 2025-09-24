@@ -1,7 +1,6 @@
 {
   "entries": [
-    "royalrealms:lt_disc_core_mod",
-    "royalrealms:enderlink_loot_modifier"
+    "royalrealms:lt_disc_core_mod"
   ],
   "replace": false
 }

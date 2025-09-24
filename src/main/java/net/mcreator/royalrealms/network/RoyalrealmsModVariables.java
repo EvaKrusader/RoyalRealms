@@ -72,10 +72,7 @@ public class RoyalrealmsModVariables {
 			event.getOriginal().revive();
 			PlayerVariables original = ((PlayerVariables) event.getOriginal().getCapability(PLAYER_VARIABLES_CAPABILITY, null).orElse(new PlayerVariables()));
 			PlayerVariables clone = ((PlayerVariables) event.getEntity().getCapability(PLAYER_VARIABLES_CAPABILITY, null).orElse(new PlayerVariables()));
-			clone.EnderlinkSoundItem = original.EnderlinkSoundItem;
-			clone.EnderlinkStartupSound = original.EnderlinkStartupSound;
 			clone.nextVersion = original.nextVersion;
-			clone.playerHasEnderlink = original.playerHasEnderlink;
 			clone.ver1 = original.ver1;
 			clone.ver2 = original.ver2;
 			clone.ver3 = original.ver3;
@@ -83,9 +80,11 @@ public class RoyalrealmsModVariables {
 			clone.barkNum = original.barkNum;
 			if (!event.isWasDeath()) {
 				clone.adrenalineDamage = original.adrenalineDamage;
-				clone.EnderlinkCounter = original.EnderlinkCounter;
 				clone.playerSkullCurse = original.playerSkullCurse;
 				clone.cloakCooldown = original.cloakCooldown;
+				clone.playerDoubleJumps = original.playerDoubleJumps;
+				clone.playerCanDoubleJump = original.playerCanDoubleJump;
+				clone.DoubleJumpLock = original.DoubleJumpLock;
 			}
 		}
 
@@ -255,11 +254,7 @@ public class RoyalrealmsModVariables {
 
 	public static class PlayerVariables {
 		public double adrenalineDamage = 0;
-		public double EnderlinkCounter = 2400.0;
-		public double EnderlinkSoundItem = 456.0;
-		public double EnderlinkStartupSound = 456.0;
 		public String nextVersion = "\"\"";
-		public boolean playerHasEnderlink = false;
 		public double playerSkullCurse = 0;
 		public double ver1 = 0.0;
 		public double ver2 = 0.0;
@@ -267,6 +262,9 @@ public class RoyalrealmsModVariables {
 		public double playerSwoon = 0;
 		public double barkNum = 0;
 		public boolean cloakCooldown = false;
+		public double playerDoubleJumps = 0;
+		public boolean playerCanDoubleJump = false;
+		public double DoubleJumpLock = 0;
 
 		public void syncPlayerVariables(Entity entity) {
 			if (entity instanceof ServerPlayer serverPlayer)
@@ -276,11 +274,7 @@ public class RoyalrealmsModVariables {
 		public Tag writeNBT() {
 			CompoundTag nbt = new CompoundTag();
 			nbt.putDouble("adrenalineDamage", adrenalineDamage);
-			nbt.putDouble("EnderlinkCounter", EnderlinkCounter);
-			nbt.putDouble("EnderlinkSoundItem", EnderlinkSoundItem);
-			nbt.putDouble("EnderlinkStartupSound", EnderlinkStartupSound);
 			nbt.putString("nextVersion", nextVersion);
-			nbt.putBoolean("playerHasEnderlink", playerHasEnderlink);
 			nbt.putDouble("playerSkullCurse", playerSkullCurse);
 			nbt.putDouble("ver1", ver1);
 			nbt.putDouble("ver2", ver2);
@@ -288,17 +282,16 @@ public class RoyalrealmsModVariables {
 			nbt.putDouble("playerSwoon", playerSwoon);
 			nbt.putDouble("barkNum", barkNum);
 			nbt.putBoolean("cloakCooldown", cloakCooldown);
+			nbt.putDouble("playerDoubleJumps", playerDoubleJumps);
+			nbt.putBoolean("playerCanDoubleJump", playerCanDoubleJump);
+			nbt.putDouble("DoubleJumpLock", DoubleJumpLock);
 			return nbt;
 		}
 
 		public void readNBT(Tag tag) {
 			CompoundTag nbt = (CompoundTag) tag;
 			adrenalineDamage = nbt.getDouble("adrenalineDamage");
-			EnderlinkCounter = nbt.getDouble("EnderlinkCounter");
-			EnderlinkSoundItem = nbt.getDouble("EnderlinkSoundItem");
-			EnderlinkStartupSound = nbt.getDouble("EnderlinkStartupSound");
 			nextVersion = nbt.getString("nextVersion");
-			playerHasEnderlink = nbt.getBoolean("playerHasEnderlink");
 			playerSkullCurse = nbt.getDouble("playerSkullCurse");
 			ver1 = nbt.getDouble("ver1");
 			ver2 = nbt.getDouble("ver2");
@@ -306,6 +299,9 @@ public class RoyalrealmsModVariables {
 			playerSwoon = nbt.getDouble("playerSwoon");
 			barkNum = nbt.getDouble("barkNum");
 			cloakCooldown = nbt.getBoolean("cloakCooldown");
+			playerDoubleJumps = nbt.getDouble("playerDoubleJumps");
+			playerCanDoubleJump = nbt.getBoolean("playerCanDoubleJump");
+			DoubleJumpLock = nbt.getDouble("DoubleJumpLock");
 		}
 	}
 
@@ -331,11 +327,7 @@ public class RoyalrealmsModVariables {
 				if (!context.getDirection().getReceptionSide().isServer()) {
 					PlayerVariables variables = ((PlayerVariables) Minecraft.getInstance().player.getCapability(PLAYER_VARIABLES_CAPABILITY, null).orElse(new PlayerVariables()));
 					variables.adrenalineDamage = message.data.adrenalineDamage;
-					variables.EnderlinkCounter = message.data.EnderlinkCounter;
-					variables.EnderlinkSoundItem = message.data.EnderlinkSoundItem;
-					variables.EnderlinkStartupSound = message.data.EnderlinkStartupSound;
 					variables.nextVersion = message.data.nextVersion;
-					variables.playerHasEnderlink = message.data.playerHasEnderlink;
 					variables.playerSkullCurse = message.data.playerSkullCurse;
 					variables.ver1 = message.data.ver1;
 					variables.ver2 = message.data.ver2;
@@ -343,6 +335,9 @@ public class RoyalrealmsModVariables {
 					variables.playerSwoon = message.data.playerSwoon;
 					variables.barkNum = message.data.barkNum;
 					variables.cloakCooldown = message.data.cloakCooldown;
+					variables.playerDoubleJumps = message.data.playerDoubleJumps;
+					variables.playerCanDoubleJump = message.data.playerCanDoubleJump;
+					variables.DoubleJumpLock = message.data.DoubleJumpLock;
 				}
 			});
 			context.setPacketHandled(true);

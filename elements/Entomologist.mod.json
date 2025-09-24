@@ -5,7 +5,7 @@
     "achievementName": "Entomologist",
     "achievementDescription": "Get all the music discs from the \"music for bugs\" series",
     "achievementIcon": {
-      "value": "CUSTOM:Enderlink"
+      "value": "CUSTOM:WishingStar"
     },
     "background": "Default",
     "disableDisplay": false,

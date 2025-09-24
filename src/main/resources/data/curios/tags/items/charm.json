@@ -1,6 +1,8 @@
 {
   "replace": false,
   "values": [
-    "royalrealms:fall_breaker_charm"
+    "royalrealms:fall_breaker_charm",
+    "royalrealms:eternal_lantern",
+    "royalrealms:slot_charm"
   ]
 }

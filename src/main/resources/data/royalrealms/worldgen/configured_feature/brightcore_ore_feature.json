@@ -1,0 +1,20 @@
+{
+  "type": "royalrealms:brightcore_ore_feature",
+  "config": {
+    "size": 4,
+    "discard_chance_on_air_exposure": 0,
+    "targets": [
+      {
+        "target": {
+          "predicate_type": "blockstate_match",
+          "block_state": {
+            "Name": "minecraft:basalt"
+          }
+        },
+        "state": {
+          "Name": "royalrealms:brightcore_ore"
+        }
+      }
+    ]
+  }
+}

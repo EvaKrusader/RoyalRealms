@@ -51,6 +51,17 @@ public class RoyalrealmsModTabs {
 				tabData.accept(RoyalrealmsModItems.CHASTITY_CAGE_BLACK.get());
 				tabData.accept(RoyalrealmsModItems.CHASTITY_CAGE_GOLD.get());
 				tabData.accept(RoyalrealmsModItems.INVISIBLE_CLOAK.get());
+				tabData.accept(RoyalrealmsModItems.SMALL_WINGS.get());
+			})
+
+					.build());
+	public static final RegistryObject<CreativeModeTab> DEV_BAUBLES = REGISTRY.register("dev_baubles",
+			() -> CreativeModeTab.builder().title(Component.translatable("item_group.royalrealms.dev_baubles")).icon(() -> new ItemStack(RoyalrealmsModItems.SLOT_HEAD.get())).displayItems((parameters, tabData) -> {
+				tabData.accept(RoyalrealmsModItems.SLOT_HEAD.get());
+				tabData.accept(RoyalrealmsModItems.SLOT_BACK.get());
+				tabData.accept(RoyalrealmsModItems.SLOT_NECKLACE.get());
+				tabData.accept(RoyalrealmsModItems.SLOT_CHARM.get());
+				tabData.accept(RoyalrealmsModItems.SLOT_RING.get());
 			})
 
 					.build());
@@ -74,6 +85,7 @@ public class RoyalrealmsModTabs {
 				tabData.accept(RoyalrealmsModItems.MUSIC_DISC_SCARAB.get());
 				tabData.accept(RoyalrealmsModItems.MUSIC_DISC_SPINY_SPIDER.get());
 				tabData.accept(RoyalrealmsModItems.MUSIC_DISC_TORTOISE_BEETLE.get());
+				tabData.accept(RoyalrealmsModItems.MUSIC_DISC_CITY_BATTLEFIELD.get());
 			}).withSearchBar().build());
 
 	@SubscribeEvent
@@ -121,6 +133,8 @@ public class RoyalrealmsModTabs {
 			tabData.accept(RoyalrealmsModItems.WATER_ARMOR_LEGGINGS.get());
 			tabData.accept(RoyalrealmsModItems.WATER_ARMOR_BOOTS.get());
 			tabData.accept(RoyalrealmsModItems.BIRYLLIUM_ARMOR_BOOTS.get());
+		} else if (tabData.getTabKey() == CreativeModeTabs.SPAWN_EGGS) {
+			tabData.accept(RoyalrealmsModItems.ETERNAL_LANTERN.get());
 		} else if (tabData.getTabKey() == CreativeModeTabs.INGREDIENTS) {
 			tabData.accept(RoyalrealmsModItems.TELOSTEEL_INGOT.get());
 			tabData.accept(RoyalrealmsModItems.STARLITE_DUST.get());
@@ -159,7 +173,6 @@ public class RoyalrealmsModTabs {
 			tabData.accept(RoyalrealmsModItems.WISHING_STAR.get());
 			tabData.accept(RoyalrealmsModItems.PLAYER_ITEM.get());
 			tabData.accept(RoyalrealmsModItems.BLACK_KNIFE.get());
-			tabData.accept(RoyalrealmsModItems.LOBOTOMIZER.get());
 			tabData.accept(RoyalrealmsModItems.BIRYLLIUM_AXE.get());
 			tabData.accept(RoyalrealmsModItems.MUSIC_DISC_HEALING.get());
 			tabData.accept(RoyalrealmsModItems.MUSIC_DISC_BORN.get());
@@ -173,8 +186,8 @@ public class RoyalrealmsModTabs {
 			tabData.accept(RoyalrealmsModItems.MUSIC_DISC_SPINY_SPIDER.get());
 			tabData.accept(RoyalrealmsModItems.MUSIC_DISC_TORTOISE_BEETLE.get());
 			tabData.accept(RoyalrealmsModItems.LORE_ITEM.get());
-			tabData.accept(RoyalrealmsModItems.GRIDWORLD.get());
 			tabData.accept(RoyalrealmsModItems.CORRUPTED_BLADE.get());
+			tabData.accept(RoyalrealmsModItems.MUSIC_DISC_CITY_BATTLEFIELD.get());
 		} else if (tabData.getTabKey() == CreativeModeTabs.FOOD_AND_DRINKS) {
 			tabData.accept(RoyalrealmsModItems.PHASING_CAN.get());
 		}

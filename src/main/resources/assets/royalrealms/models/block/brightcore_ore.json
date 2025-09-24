@@ -1,8 +1,13 @@
 {
-  "parent": "block/cross",
+  "parent": "block/cube",
   "textures": {
-    "cross": "royalrealms:block/brightcore_ore",
-    "particle": "royalrealms:block/brightcore_ore"
+    "down": "royalrealms:block/brightcore_ore_top",
+    "up": "royalrealms:block/brightcore_ore_top",
+    "north": "royalrealms:block/brightcore_ore_side",
+    "east": "royalrealms:block/brightcore_ore_side",
+    "south": "royalrealms:block/brightcore_ore_side",
+    "west": "royalrealms:block/brightcore_ore_side",
+    "particle": "royalrealms:block/brightcore_ore_top"
   },
   "render_type": "cutout_mipped"
 }

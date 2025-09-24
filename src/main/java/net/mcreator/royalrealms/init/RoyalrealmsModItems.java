@@ -31,6 +31,12 @@ import net.mcreator.royalrealms.item.TelosteelHoeItem;
 import net.mcreator.royalrealms.item.TelosteelAxeItem;
 import net.mcreator.royalrealms.item.TelosteelArmorItem;
 import net.mcreator.royalrealms.item.StarliteDustItem;
+import net.mcreator.royalrealms.item.SmallWingsItem;
+import net.mcreator.royalrealms.item.SlotRingItem;
+import net.mcreator.royalrealms.item.SlotNecklaceItem;
+import net.mcreator.royalrealms.item.SlotHeadItem;
+import net.mcreator.royalrealms.item.SlotCharmItem;
+import net.mcreator.royalrealms.item.SlotBackItem;
 import net.mcreator.royalrealms.item.ShadowCloakItem;
 import net.mcreator.royalrealms.item.RawTungstenItem;
 import net.mcreator.royalrealms.item.PlayerItemItem;
@@ -49,6 +55,7 @@ import net.mcreator.royalrealms.item.MusicDiscMothItem;
 import net.mcreator.royalrealms.item.MusicDiscIsopodItem;
 import net.mcreator.royalrealms.item.MusicDiscHealingItem;
 import net.mcreator.royalrealms.item.MusicDiscGlowingSnowItem;
+import net.mcreator.royalrealms.item.MusicDiscCityBattlefieldItem;
 import net.mcreator.royalrealms.item.MusicDiscCOREItem;
 import net.mcreator.royalrealms.item.MusicDiscButterflyItem;
 import net.mcreator.royalrealms.item.MusicDiscBumblebeeItem;
@@ -57,16 +64,14 @@ import net.mcreator.royalrealms.item.MusicDiscBlackKnifeItem;
 import net.mcreator.royalrealms.item.MusicDisc7l011Item;
 import net.mcreator.royalrealms.item.LustTrimItemItem;
 import net.mcreator.royalrealms.item.LoreItemItem;
-import net.mcreator.royalrealms.item.LobotomizerItem;
 import net.mcreator.royalrealms.item.InvisibleInkItem;
 import net.mcreator.royalrealms.item.HoleSwitchItem;
-import net.mcreator.royalrealms.item.GridworldItem;
 import net.mcreator.royalrealms.item.FluoriteNecklaceItem;
 import net.mcreator.royalrealms.item.FluoriteItem;
 import net.mcreator.royalrealms.item.FixHoleItem;
 import net.mcreator.royalrealms.item.FallBreakerCharmItem;
 import net.mcreator.royalrealms.item.ExperienceAmuletItem;
-import net.mcreator.royalrealms.item.EnderlinkItem;
+import net.mcreator.royalrealms.item.EternalLanternItem;
 import net.mcreator.royalrealms.item.CursedSkullItem;
 import net.mcreator.royalrealms.item.CorruptedLiquidItem;
 import net.mcreator.royalrealms.item.CorruptedBladeItem;
@@ -96,7 +101,6 @@ public class RoyalrealmsModItems {
 	public static final RegistryObject<Item> TELOSTEEL_ARMOR_CHESTPLATE = REGISTRY.register("telosteel_armor_chestplate", () -> new TelosteelArmorItem.Chestplate());
 	public static final RegistryObject<Item> TELOSTEEL_ARMOR_LEGGINGS = REGISTRY.register("telosteel_armor_leggings", () -> new TelosteelArmorItem.Leggings());
 	public static final RegistryObject<Item> TELOSTEEL_ARMOR_BOOTS = REGISTRY.register("telosteel_armor_boots", () -> new TelosteelArmorItem.Boots());
-	public static final RegistryObject<Item> ENDERLINK = REGISTRY.register("enderlink", () -> new EnderlinkItem());
 	public static final RegistryObject<Item> STARLITE_DUST = REGISTRY.register("starlite_dust", () -> new StarliteDustItem());
 	public static final RegistryObject<Item> STARLITE_ORE = block(RoyalrealmsModBlocks.STARLITE_ORE);
 	public static final RegistryObject<Item> STARLITE_BLOCK = block(RoyalrealmsModBlocks.STARLITE_BLOCK);
@@ -144,7 +148,6 @@ public class RoyalrealmsModItems {
 	public static final RegistryObject<Item> SPECTRAL_BLOCK = block(RoyalrealmsModBlocks.SPECTRAL_BLOCK);
 	public static final RegistryObject<Item> VANTABLACK = block(RoyalrealmsModBlocks.VANTABLACK);
 	public static final RegistryObject<Item> RAINBOW = block(RoyalrealmsModBlocks.RAINBOW);
-	public static final RegistryObject<Item> LOBOTOMIZER = REGISTRY.register("lobotomizer", () -> new LobotomizerItem());
 	public static final RegistryObject<Item> ANGEL_SHOT = REGISTRY.register("angel_shot", () -> new AngelShotItem());
 	public static final RegistryObject<Item> BIRYLLIUM = REGISTRY.register("biryllium", () -> new BirylliumItem());
 	public static final RegistryObject<Item> BIRYLLIUM_ORE = block(RoyalrealmsModBlocks.BIRYLLIUM_ORE);
@@ -179,7 +182,6 @@ public class RoyalrealmsModItems {
 	public static final RegistryObject<Item> GRIDSTONE_TILES_STAIRS = block(RoyalrealmsModBlocks.GRIDSTONE_TILES_STAIRS);
 	public static final RegistryObject<Item> INVISIBLE_CLOAK = REGISTRY.register("invisible_cloak", () -> new ShadowCloakItem());
 	public static final RegistryObject<Item> INVISIBLE_INK = REGISTRY.register("invisible_ink", () -> new InvisibleInkItem());
-	public static final RegistryObject<Item> GRIDWORLD = REGISTRY.register("gridworld", () -> new GridworldItem());
 	public static final RegistryObject<Item> GRIDPORTAL = block(RoyalrealmsModBlocks.GRIDPORTAL);
 	public static final RegistryObject<Item> GRIDGLASS_BLOCK = block(RoyalrealmsModBlocks.GRIDGLASS_BLOCK);
 	public static final RegistryObject<Item> GRIDGLASS = block(RoyalrealmsModBlocks.GRIDGLASS);
@@ -187,6 +189,14 @@ public class RoyalrealmsModItems {
 	public static final RegistryObject<Item> GRIDSTONE_BLOCK_TILE = block(RoyalrealmsModBlocks.GRIDSTONE_BLOCK_TILE);
 	public static final RegistryObject<Item> CORRUPTED_BLADE = REGISTRY.register("corrupted_blade", () -> new CorruptedBladeItem());
 	public static final RegistryObject<Item> CORRUPTED_LIQUID_BUCKET = REGISTRY.register("corrupted_liquid_bucket", () -> new CorruptedLiquidItem());
+	public static final RegistryObject<Item> ETERNAL_LANTERN = REGISTRY.register("eternal_lantern", () -> new EternalLanternItem());
+	public static final RegistryObject<Item> MUSIC_DISC_CITY_BATTLEFIELD = REGISTRY.register("music_disc_city_battlefield", () -> new MusicDiscCityBattlefieldItem());
+	public static final RegistryObject<Item> SMALL_WINGS = REGISTRY.register("small_wings", () -> new SmallWingsItem());
+	public static final RegistryObject<Item> SLOT_HEAD = REGISTRY.register("slot_head", () -> new SlotHeadItem());
+	public static final RegistryObject<Item> SLOT_BACK = REGISTRY.register("slot_back", () -> new SlotBackItem());
+	public static final RegistryObject<Item> SLOT_NECKLACE = REGISTRY.register("slot_necklace", () -> new SlotNecklaceItem());
+	public static final RegistryObject<Item> SLOT_CHARM = REGISTRY.register("slot_charm", () -> new SlotCharmItem());
+	public static final RegistryObject<Item> SLOT_RING = REGISTRY.register("slot_ring", () -> new SlotRingItem());
 
 	// Start of user code block custom items
 	// End of user code block custom items

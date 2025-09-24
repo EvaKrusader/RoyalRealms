@@ -6,8 +6,13 @@
     "targets": [
       {
         "target": {
-          "predicate_type": "tag_match",
-          "tag": "stone_ore_replaceables"
+          "predicate_type": "blockstate_match",
+          "block_state": {
+            "Name": "minecraft:basalt",
+            "Properties": {
+              "axis": "y"
+            }
+          }
         },
         "state": {
           "Name": "royalrealms:brightcore_ore"

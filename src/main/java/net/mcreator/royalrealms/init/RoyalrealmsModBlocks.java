@@ -30,7 +30,6 @@ import net.mcreator.royalrealms.block.OlympianGrassBlock;
 import net.mcreator.royalrealms.block.ObsidianGlassBlock;
 import net.mcreator.royalrealms.block.NeoniumOreBlock;
 import net.mcreator.royalrealms.block.NeoniumBlockBlock;
-import net.mcreator.royalrealms.block.GridworldPortalBlock;
 import net.mcreator.royalrealms.block.GridstoneTilesStairsBlock;
 import net.mcreator.royalrealms.block.GridstoneTilesSlabBlock;
 import net.mcreator.royalrealms.block.GridstoneTilesBlock;
@@ -91,7 +90,6 @@ public class RoyalrealmsModBlocks {
 	public static final RegistryObject<Block> GRIDSTONE_STAIRS = REGISTRY.register("gridstone_stairs", () -> new GridstoneStairsBlock());
 	public static final RegistryObject<Block> GRIDSTONE_TILES_SLAB = REGISTRY.register("gridstone_tiles_slab", () -> new GridstoneTilesSlabBlock());
 	public static final RegistryObject<Block> GRIDSTONE_TILES_STAIRS = REGISTRY.register("gridstone_tiles_stairs", () -> new GridstoneTilesStairsBlock());
-	public static final RegistryObject<Block> GRIDWORLD_PORTAL = REGISTRY.register("gridworld_portal", () -> new GridworldPortalBlock());
 	public static final RegistryObject<Block> GRIDPORTAL = REGISTRY.register("gridportal", () -> new GridportalBlock());
 	public static final RegistryObject<Block> GRIDGLASS_BLOCK = REGISTRY.register("gridglass_block", () -> new GridglassBlockBlock());
 	public static final RegistryObject<Block> GRIDGLASS = REGISTRY.register("gridglass", () -> new GridglassBlock());

@@ -16,6 +16,7 @@ import net.minecraft.client.Minecraft;
 import net.mcreator.royalrealms.procedures.ReturnWorldTimeProcedure;
 import net.mcreator.royalrealms.procedures.ReturnSwoonProcedure;
 import net.mcreator.royalrealms.procedures.ReturnSkullProcedure;
+import net.mcreator.royalrealms.procedures.ReturnDoubleJumpProcedure;
 import net.mcreator.royalrealms.procedures.ReturnAdrenalineProcedure;
 
 @Mod.EventBusSubscriber({Dist.CLIENT})
@@ -48,6 +49,9 @@ public class DevOVLOverlay {
 			event.getGuiGraphics().drawString(Minecraft.getInstance().font,
 
 					ReturnSwoonProcedure.execute(entity), 15, 49, -1, false);
+			event.getGuiGraphics().drawString(Minecraft.getInstance().font,
+
+					ReturnDoubleJumpProcedure.execute(entity), 15, 63, -1, false);
 		}
 	}
 }

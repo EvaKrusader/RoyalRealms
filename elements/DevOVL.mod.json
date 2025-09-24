@@ -71,6 +71,23 @@
           "x": 15,
           "y": 49
         }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_proc_return_double_jump",
+          "text": {
+            "fixedValue": "",
+            "name": "ReturnDoubleJump"
+          },
+          "color": {
+            "value": -1,
+            "falpha": 0.0
+          },
+          "anchorPoint": "TOP_LEFT",
+          "x": 15,
+          "y": 63
+        }
       }
     ],
     "baseTexture": "",

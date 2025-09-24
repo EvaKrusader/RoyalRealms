@@ -133,8 +133,8 @@
       }
     ],
     "generationShape": "UNIFORM",
-    "frequencyPerChunks": 5,
-    "frequencyOnChunk": 3,
+    "frequencyPerChunks": 2,
+    "frequencyOnChunk": 2,
     "minGenerateHeight": -64,
     "maxGenerateHeight": 0
   }

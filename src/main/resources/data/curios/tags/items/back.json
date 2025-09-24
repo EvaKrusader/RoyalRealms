@@ -1,6 +1,8 @@
 {
   "replace": false,
   "values": [
-    "royalrealms:invisible_cloak"
+    "royalrealms:invisible_cloak",
+    "royalrealms:small_wings",
+    "royalrealms:slot_back"
   ]
 }

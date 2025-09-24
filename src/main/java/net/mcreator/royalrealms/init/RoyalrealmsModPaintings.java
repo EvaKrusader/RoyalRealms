@@ -44,4 +44,8 @@ public class RoyalrealmsModPaintings {
 	public static final RegistryObject<PaintingVariant> JINX_FRIEND = REGISTRY.register("jinx_friend", () -> new PaintingVariant(16, 32));
 	public static final RegistryObject<PaintingVariant> DEER = REGISTRY.register("deer", () -> new PaintingVariant(16, 32));
 	public static final RegistryObject<PaintingVariant> IRIS = REGISTRY.register("iris", () -> new PaintingVariant(16, 16));
+	public static final RegistryObject<PaintingVariant> BAZINGA = REGISTRY.register("bazinga", () -> new PaintingVariant(16, 16));
+	public static final RegistryObject<PaintingVariant> ANTIBODY = REGISTRY.register("antibody", () -> new PaintingVariant(64, 64));
+	public static final RegistryObject<PaintingVariant> BURNING_TROLL = REGISTRY.register("burning_troll", () -> new PaintingVariant(64, 64));
+	public static final RegistryObject<PaintingVariant> BURNING_SKULL = REGISTRY.register("burning_skull", () -> new PaintingVariant(64, 64));
 }

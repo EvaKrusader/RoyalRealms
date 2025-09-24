@@ -1,0 +1,9 @@
+{
+  "asset_name": "experience_trim",
+  "description": {
+    "color": "#97FF00",
+    "translate": "trim_material.royalrealms.experience_trim"
+  },
+  "ingredient": "minecraft:experience_bottle",
+  "item_model_index": 0.0
+}

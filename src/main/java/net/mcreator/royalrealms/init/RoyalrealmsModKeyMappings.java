@@ -17,6 +17,7 @@ import net.minecraft.client.KeyMapping;
 
 import net.mcreator.royalrealms.network.SparkleMessage;
 import net.mcreator.royalrealms.network.GamemodeSwitcherMessage;
+import net.mcreator.royalrealms.network.DoubleJumpKeybindMessage;
 import net.mcreator.royalrealms.RoyalrealmsMod;
 
 @Mod.EventBusSubscriber(bus = Mod.EventBusSubscriber.Bus.MOD, value = {Dist.CLIENT})
@@ -47,11 +48,25 @@ public class RoyalrealmsModKeyMappings {
 			isDownOld = isDown;
 		}
 	};
+	public static final KeyMapping DOUBLE_JUMP_KEYBIND = new KeyMapping("key.royalrealms.double_jump_keybind", GLFW.GLFW_KEY_SPACE, "key.categories.misc") {
+		private boolean isDownOld = false;
+
+		@Override
+		public void setDown(boolean isDown) {
+			super.setDown(isDown);
+			if (isDownOld != isDown && isDown) {
+				RoyalrealmsMod.PACKET_HANDLER.sendToServer(new DoubleJumpKeybindMessage(0, 0));
+				DoubleJumpKeybindMessage.pressAction(Minecraft.getInstance().player, 0, 0);
+			}
+			isDownOld = isDown;
+		}
+	};
 
 	@SubscribeEvent
 	public static void registerKeyMappings(RegisterKeyMappingsEvent event) {
 		event.register(GAMEMODE_SWITCHER);
 		event.register(SPARKLE);
+		event.register(DOUBLE_JUMP_KEYBIND);
 	}
 
 	@Mod.EventBusSubscriber({Dist.CLIENT})
@@ -61,6 +76,7 @@ public class RoyalrealmsModKeyMappings {
 			if (Minecraft.getInstance().screen == null) {
 				GAMEMODE_SWITCHER.consumeClick();
 				SPARKLE.consumeClick();
+				DOUBLE_JUMP_KEYBIND.consumeClick();
 			}
 		}
 	}

@@ -51,6 +51,6 @@
     ],
     "texture": "neonium_e",
     "portalTexture": "gridstone",
-    "enablePortal": true
+    "enablePortal": false
   }
 }

@@ -308,81 +308,6 @@
       "path": "~/Recipes"
     },
     {
-      "name": "Enderlink",
-      "type": "item",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "enderlink",
-      "metadata": {
-        "files": [
-          "src/main/java/net/mcreator/royalrealms/item/EnderlinkItem.java",
-          "src/main/resources/assets/royalrealms/models/item/enderlink.json"
-        ]
-      },
-      "path": "~/Items/Enderlink"
-    },
-    {
-      "name": "EnderlinkDamage",
-      "type": "damagetype",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "enderlink_damage",
-      "metadata": {
-        "files": [
-          "src/main/resources/data/royalrealms/damage_type/enderlink_damage.json"
-        ]
-      },
-      "path": "~/Items/Enderlink"
-    },
-    {
-      "name": "EnderlinkPlayerFinishesUsingItem",
-      "type": "procedure",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "enderlink_player_finishes_using_item",
-      "metadata": {
-        "files": [
-          "src/main/java/net/mcreator/royalrealms/procedures/EnderlinkPlayerFinishesUsingItemProcedure.java"
-        ],
-        "dependencies": [
-          {
-            "name": "entity",
-            "type": "entity"
-          },
-          {
-            "name": "x",
-            "type": "number"
-          },
-          {
-            "name": "y",
-            "type": "number"
-          },
-          {
-            "name": "z",
-            "type": "number"
-          },
-          {
-            "name": "world",
-            "type": "world"
-          }
-        ]
-      },
-      "path": "~/Items/Enderlink"
-    },
-    {
-      "name": "NeuralAugment",
-      "type": "achievement",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "neural_augment",
-      "metadata": {
-        "files": [
-          "src/main/resources/data/royalrealms/advancements/neural_augment.json"
-        ]
-      },
-      "path": "~/Items/Enderlink"
-    },
-    {
       "name": "Magnet",
       "type": "enchantment",
       "compiles": true,
@@ -717,99 +642,6 @@
         ]
       },
       "path": "~/Ores/Neonium"
-    },
-    {
-      "name": "EnderlinkTalkProcedure",
-      "type": "procedure",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "enderlink_talk_procedure",
-      "metadata": {
-        "files": [
-          "src/main/java/net/mcreator/royalrealms/procedures/EnderlinkTalkProcedureProcedure.java"
-        ],
-        "dependencies": [
-          {
-            "name": "entity",
-            "type": "entity"
-          },
-          {
-            "name": "world",
-            "type": "world"
-          }
-        ]
-      },
-      "path": "~/Items/Enderlink"
-    },
-    {
-      "name": "EnderlinkCountdown",
-      "type": "procedure",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "enderlink_countdown",
-      "metadata": {
-        "files": [
-          "src/main/java/net/mcreator/royalrealms/procedures/EnderlinkCountdownProcedure.java"
-        ],
-        "dependencies": [
-          {
-            "name": "entity",
-            "type": "entity"
-          },
-          {
-            "name": "world",
-            "type": "world"
-          }
-        ]
-      },
-      "path": "~/Items/Enderlink"
-    },
-    {
-      "name": "EnderlinkTalkList",
-      "type": "procedure",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "enderlink_talk_list",
-      "metadata": {
-        "files": [
-          "src/main/java/net/mcreator/royalrealms/procedures/EnderlinkTalkListProcedure.java"
-        ],
-        "dependencies": [
-          {
-            "name": "entity",
-            "type": "entity"
-          }
-        ]
-      },
-      "path": "~/Items/Enderlink"
-    },
-    {
-      "name": "EnderlinkPlaysound",
-      "type": "procedure",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "enderlink_playsound",
-      "metadata": {
-        "files": [
-          "src/main/java/net/mcreator/royalrealms/procedures/EnderlinkPlaysoundProcedure.java"
-        ],
-        "dependencies": []
-      },
-      "path": "~/Items/Enderlink"
-    },
-    {
-      "name": "EnderlinkStartupSound",
-      "type": "procedure",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "enderlink_startup_sound",
-      "metadata": {
-        "files": [
-          "src/main/java/net/mcreator/royalrealms/procedures/EnderlinkStartupSoundProcedure.java"
-        ],
-        "dependencies": []
-      },
-      "path": "~/Items/Enderlink"
     },
     {
       "name": "Thunderstrike",
@@ -2306,42 +2138,6 @@
       }
     },
     {
-      "name": "DevEnderlinkCommand",
-      "type": "command",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "dev_enderlink_command",
-      "metadata": {
-        "files": [
-          "src/main/java/net/mcreator/royalrealms/command/DevEnderlinkCommandCommand.java"
-        ]
-      },
-      "path": "~/Dev"
-    },
-    {
-      "name": "EnderlinkDev",
-      "type": "procedure",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "enderlink_dev",
-      "metadata": {
-        "files": [
-          "src/main/java/net/mcreator/royalrealms/procedures/EnderlinkDevProcedure.java"
-        ],
-        "dependencies": [
-          {
-            "name": "arguments",
-            "type": "cmdcontext"
-          },
-          {
-            "name": "entity",
-            "type": "entity"
-          }
-        ]
-      },
-      "path": "~/Items/Enderlink"
-    },
-    {
       "name": "WaterArmor",
       "type": "armor",
       "compiles": true,
@@ -2771,32 +2567,6 @@
       "path": "~/Advancements"
     },
     {
-      "name": "EnderlinkLoot",
-      "type": "loottable",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "enderlink_loot",
-      "metadata": {
-        "files": [
-          "src/main/resources/data/royalrealms/loot_tables/chests/enderlink_loot.json"
-        ]
-      },
-      "path": "~/Items/Enderlink"
-    },
-    {
-      "name": "EnderlinkLootModifier",
-      "type": "lootmodifier",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "enderlink_loot_modifier",
-      "metadata": {
-        "files": [
-          "src/main/resources/data/royalrealms/loot_modifiers/enderlink_loot_modifier.json"
-        ]
-      },
-      "path": "~/Items/Enderlink"
-    },
-    {
       "name": "HoleSwitchRightclicked",
       "type": "procedure",
       "compiles": true,
@@ -2906,10 +2676,6 @@
           "src/main/java/net/mcreator/royalrealms/procedures/SeriesTooltipProcedure.java"
         ],
         "dependencies": [
-          {
-            "name": "entity",
-            "type": "entity"
-          },
           {
             "name": "itemstack",
             "type": "itemstack"
@@ -3604,69 +3370,6 @@
       "path": "~/Blocks"
     },
     {
-      "name": "LobotomyDamage",
-      "type": "damagetype",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "lobotomy_damage",
-      "metadata": {
-        "files": [
-          "src/main/resources/data/royalrealms/damage_type/lobotomy_damage.json"
-        ]
-      },
-      "path": "~/Items"
-    },
-    {
-      "name": "Freedom",
-      "type": "achievement",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "freedom",
-      "metadata": {
-        "files": [
-          "src/main/resources/data/royalrealms/advancements/freedom.json"
-        ]
-      },
-      "path": "~/Advancements"
-    },
-    {
-      "name": "LobotomizerPlayerFinishesUsingItem",
-      "type": "procedure",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "lobotomizer_player_finishes_using_item",
-      "metadata": {
-        "files": [
-          "src/main/java/net/mcreator/royalrealms/procedures/LobotomizerPlayerFinishesUsingItemProcedure.java"
-        ],
-        "dependencies": [
-          {
-            "name": "entity",
-            "type": "entity"
-          },
-          {
-            "name": "world",
-            "type": "world"
-          }
-        ]
-      },
-      "path": "~/Items"
-    },
-    {
-      "name": "Lobotomizer",
-      "type": "item",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "lobotomizer",
-      "metadata": {
-        "files": [
-          "src/main/java/net/mcreator/royalrealms/item/LobotomizerItem.java",
-          "src/main/resources/assets/royalrealms/models/item/lobotomizer.json"
-        ]
-      },
-      "path": "~/Items"
-    },
-    {
       "name": "AngelProjectile",
       "type": "projectile",
       "compiles": true,
@@ -4086,12 +3789,7 @@
         "files": [
           "src/main/java/net/mcreator/royalrealms/procedures/BedrockFogProcedure.java"
         ],
-        "dependencies": [
-          {
-            "name": "entity",
-            "type": "entity"
-          }
-        ]
+        "dependencies": []
       },
       "path": "~/Features"
     },
@@ -4930,16 +4628,8 @@
       "metadata": {
         "files": [
           "src/main/java/net/mcreator/royalrealms/world/dimension/GridworldDimension.java",
-          "src/main/java/net/mcreator/royalrealms/world/teleporter/GridworldTeleporter.java",
           "src/main/resources/data/royalrealms/dimension_type/gridworld.json",
-          "src/main/resources/assets/royalrealms/models/item/gridworld.json",
-          "src/main/java/net/mcreator/royalrealms/world/teleporter/GridworldPortalShape.java",
-          "src/main/resources/assets/royalrealms/models/block/gridworld_portal_ns.json",
-          "src/main/resources/data/royalrealms/dimension/gridworld.json",
-          "src/main/java/net/mcreator/royalrealms/block/GridworldPortalBlock.java",
-          "src/main/resources/assets/royalrealms/blockstates/gridworld_portal.json",
-          "src/main/resources/assets/royalrealms/models/block/gridworld_portal_ew.json",
-          "src/main/java/net/mcreator/royalrealms/item/GridworldItem.java"
+          "src/main/resources/data/royalrealms/dimension/gridworld.json"
         ]
       },
       "path": "~/Gridworld"
@@ -5518,6 +5208,405 @@
         ]
       },
       "path": "~/Ores/Telosteel"
+    },
+    {
+      "name": "FluoriteOreFeatureAdditionalGenerationCondition",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "fluorite_ore_feature_additional_generation_condition",
+      "metadata": {
+        "return_type": "logic",
+        "files": [
+          "src/main/java/net/mcreator/royalrealms/procedures/FluoriteOreFeatureAdditionalGenerationConditionProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      },
+      "path": "~/Ores/Fluorite"
+    },
+    {
+      "name": "FluoriteOreFeature",
+      "type": "feature",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "fluorite_ore_feature",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/royalrealms/world/features/FluoriteOreFeatureFeature.java",
+          "src/main/resources/data/royalrealms/worldgen/placed_feature/fluorite_ore_feature.json",
+          "src/main/resources/data/royalrealms/forge/biome_modifier/fluorite_ore_feature_biome_modifier.json",
+          "src/main/resources/data/royalrealms/worldgen/configured_feature/fluorite_ore_feature.json"
+        ]
+      },
+      "path": "~/Ores/Fluorite"
+    },
+    {
+      "name": "TungstenOreFeature",
+      "type": "feature",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "tungsten_ore_feature",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/royalrealms/forge/biome_modifier/tungsten_ore_feature_biome_modifier.json",
+          "src/main/resources/data/royalrealms/worldgen/configured_feature/tungsten_ore_feature.json",
+          "src/main/java/net/mcreator/royalrealms/world/features/TungstenOreFeatureFeature.java",
+          "src/main/resources/data/royalrealms/worldgen/placed_feature/tungsten_ore_feature.json"
+        ]
+      },
+      "path": "~/Ores/Tungsten"
+    },
+    {
+      "name": "TungstenOreFeatureAdditionalGenerationCondition",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "tungsten_ore_feature_additional_generation_condition",
+      "metadata": {
+        "return_type": "logic",
+        "files": [
+          "src/main/java/net/mcreator/royalrealms/procedures/TungstenOreFeatureAdditionalGenerationConditionProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      },
+      "path": "~/Ores/Tungsten"
+    },
+    {
+      "name": "EternalLantern",
+      "type": "curiosbauble",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "eternal_lantern",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/royalrealms/models/item/eternal_lantern.json",
+          "src/main/java/net/mcreator/royalrealms/item/EternalLanternItem.java"
+        ]
+      },
+      "path": "~/Curio/EverLantern"
+    },
+    {
+      "name": "MusicDiscCityBattlefield",
+      "type": "musicdisc",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "music_disc_city_battlefield",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/royalrealms/item/MusicDiscCityBattlefieldItem.java",
+          "src/main/resources/assets/royalrealms/models/item/music_disc_city_battlefield.json"
+        ]
+      },
+      "path": "~/Music/TBD"
+    },
+    {
+      "name": "Bazinga",
+      "type": "painting",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "bazinga",
+      "metadata": {
+        "files": []
+      },
+      "path": "~/Paintings"
+    },
+    {
+      "name": "Antibody",
+      "type": "painting",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "antibody",
+      "metadata": {
+        "files": []
+      },
+      "path": "~/Paintings"
+    },
+    {
+      "name": "BurningTroll",
+      "type": "painting",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "burning_troll",
+      "metadata": {
+        "files": []
+      },
+      "path": "~/Paintings"
+    },
+    {
+      "name": "BurningSkull",
+      "type": "painting",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "burning_skull",
+      "metadata": {
+        "files": []
+      },
+      "path": "~/Paintings"
+    },
+    {
+      "name": "BrightcoreOreFeature",
+      "type": "feature",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "brightcore_ore_feature",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/royalrealms/world/features/BrightcoreOreFeatureFeature.java",
+          "src/main/resources/data/royalrealms/forge/biome_modifier/brightcore_ore_feature_biome_modifier.json",
+          "src/main/resources/data/royalrealms/worldgen/configured_feature/brightcore_ore_feature.json",
+          "src/main/resources/data/royalrealms/worldgen/placed_feature/brightcore_ore_feature.json"
+        ]
+      },
+      "path": "~/Ores/Brightcore"
+    },
+    {
+      "name": "BrightcoreExtraGeneration",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "brightcore_extra_generation",
+      "metadata": {
+        "return_type": "logic",
+        "files": [
+          "src/main/java/net/mcreator/royalrealms/procedures/BrightcoreExtraGenerationProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      },
+      "path": "~/Ores/Brightcore"
+    },
+    {
+      "name": "ExperienceTrim",
+      "type": "trimmaterial",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "experience_trim",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/royalrealms/trim_material/experience_trim.json"
+        ]
+      },
+      "path": "~/Armor Trims"
+    },
+    {
+      "name": "SmallWings",
+      "type": "curiosbauble",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "small_wings",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/royalrealms/models/item/small_wings.json",
+          "src/main/java/net/mcreator/royalrealms/item/SmallWingsItem.java"
+        ]
+      },
+      "path": "~/Curio/SmallWings"
+    },
+    {
+      "name": "SmallWingsJump",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "small_wings_jump",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/royalrealms/procedures/SmallWingsJumpProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      },
+      "path": "~/Curio/SmallWings"
+    },
+    {
+      "name": "DoubleJumpKeybind",
+      "type": "keybind",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "double_jump_keybind",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/royalrealms/network/DoubleJumpKeybindMessage.java"
+        ]
+      },
+      "path": "~/Curio/SmallWings"
+    },
+    {
+      "name": "ReturnDoubleJump",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "return_double_jump",
+      "metadata": {
+        "return_type": "string",
+        "files": [
+          "src/main/java/net/mcreator/royalrealms/procedures/ReturnDoubleJumpProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      },
+      "path": "~/Dev"
+    },
+    {
+      "name": "SmallWingsGain",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "small_wings_gain",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/royalrealms/procedures/SmallWingsGainProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      },
+      "path": "~/Curio/SmallWings"
+    },
+    {
+      "name": "DevBaubles",
+      "type": "tab",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "dev_baubles",
+      "metadata": {
+        "files": []
+      },
+      "path": "~/Curio/Slots/SlotItems"
+    },
+    {
+      "name": "SlotHead",
+      "type": "curiosbauble",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "slot_head",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/royalrealms/item/SlotHeadItem.java",
+          "src/main/resources/assets/royalrealms/models/item/slot_head.json"
+        ]
+      },
+      "path": "~/Curio/Slots/SlotItems"
+    },
+    {
+      "name": "SlotBack",
+      "type": "curiosbauble",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "slot_back",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/royalrealms/models/item/slot_back.json",
+          "src/main/java/net/mcreator/royalrealms/item/SlotBackItem.java"
+        ]
+      },
+      "path": "~/Curio/Slots/SlotItems"
+    },
+    {
+      "name": "SlotNecklace",
+      "type": "curiosbauble",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "slot_necklace",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/royalrealms/models/item/slot_necklace.json",
+          "src/main/java/net/mcreator/royalrealms/item/SlotNecklaceItem.java"
+        ]
+      },
+      "path": "~/Curio/Slots/SlotItems"
+    },
+    {
+      "name": "SlotCharm",
+      "type": "curiosbauble",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "slot_charm",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/royalrealms/item/SlotCharmItem.java",
+          "src/main/resources/assets/royalrealms/models/item/slot_charm.json"
+        ]
+      },
+      "path": "~/Curio/Slots/SlotItems"
+    },
+    {
+      "name": "SlotRing",
+      "type": "curiosbauble",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "slot_ring",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/royalrealms/item/SlotRingItem.java",
+          "src/main/resources/assets/royalrealms/models/item/slot_ring.json"
+        ]
+      },
+      "path": "~/Curio/Slots/SlotItems"
     }
   ],
   "variable_elements": [
@@ -5526,24 +5615,6 @@
       "type": "number",
       "scope": "player_lifetime",
       "value": "0"
-    },
-    {
-      "name": "EnderlinkCounter",
-      "type": "number",
-      "scope": "player_lifetime",
-      "value": "2400.0"
-    },
-    {
-      "name": "EnderlinkSoundItem",
-      "type": "number",
-      "scope": "player_persistent",
-      "value": "456.0"
-    },
-    {
-      "name": "EnderlinkStartupSound",
-      "type": "number",
-      "scope": "player_persistent",
-      "value": "456.0"
     },
     {
       "name": "fluidSwitch",
@@ -5556,12 +5627,6 @@
       "type": "string",
       "scope": "player_persistent",
       "value": "\"\""
-    },
-    {
-      "name": "playerHasEnderlink",
-      "type": "logic",
-      "scope": "player_persistent",
-      "value": "false"
     },
     {
       "name": "playerSkullCurse",
@@ -5604,6 +5669,24 @@
       "type": "logic",
       "scope": "player_lifetime",
       "value": "false"
+    },
+    {
+      "name": "playerDoubleJumps",
+      "type": "number",
+      "scope": "player_lifetime",
+      "value": "0"
+    },
+    {
+      "name": "playerCanDoubleJump",
+      "type": "logic",
+      "scope": "player_lifetime",
+      "value": "false"
+    },
+    {
+      "name": "DoubleJumpLock",
+      "type": "number",
+      "scope": "player_lifetime",
+      "value": "0"
     }
   ],
   "sound_elements": [
@@ -5889,10 +5972,20 @@
       "~CUSTOM:FixHole"
     ],
     "BLOCKS:minecraft:valid_spawn": [],
+    "BLOCKS:minecraft:tungsten_ore_replace": [
+      "Blocks.DEEPSLATE_COAL_ORE",
+      "Blocks.DEEPSLATE_IRON_ORE",
+      "Blocks.DEEPSLATE_REDSTONE_ORE",
+      "Blocks.DEEPSLATE_GOLD_ORE",
+      "Blocks.DEEPSLATE_COPPER_ORE"
+    ],
     "ITEMS:minecraft:hoes": [
       "~CUSTOM:TelosteelHoe"
     ],
     "BLOCKS:minecraft:logs": [],
+    "ITEMS:minecraft:artifact_blackknife": [
+      "CUSTOM:BlackKnife"
+    ],
     "ITEMS:mod:magnet_tools": [
       "TAG:minecraft:pickaxes",
       "TAG:minecraft:axes",
@@ -5955,6 +6048,7 @@
       "TAG:minecraft:crops"
     ],
     "ITEMS:minecraft:music_discs": [
+      "~CUSTOM:MusicDiscCityBattlefield",
       "~CUSTOM:MusicDiscTortoiseBeetle",
       "~CUSTOM:MusicDiscSpinySpider",
       "~CUSTOM:MusicDiscScarab",
@@ -6071,7 +6165,6 @@
     "en_us": {
       "block.royalrealms.gridstone": "Gridstone",
       "painting.royalrealms.ice_cube.author": "Lilypad",
-      "advancements.neural_augment.descr": "Install Enderlink",
       "painting.royalrealms.ice_cube.title": "Ice Cube",
       "item.royalrealms.black_knife": "Black Knife",
       "subtitles.record_tv_time": "",
@@ -6083,34 +6176,34 @@
       "item.royalrealms.music_disc_weevil": "§2Music Disc",
       "item.royalrealms.music_disc_core.desc": "toby fox - CORE",
       "block.royalrealms.obsidian_glass": "Obsidian Glass",
-      "death.attack.enderlink_damage.item": "%1$s was killed by %2$s using %3$s",
       "painting.royalrealms.lcl.title": "Near the LCL Sea",
       "block.royalrealms.rainbow": "Rainbow",
       "item.royalrealms.music_disc_spiny_spider.desc": "camiidae - spiny spider",
       "block.royalrealms.raw_tungsten_block": "Raw Tungsten Block",
+      "painting.royalrealms.burning_skull.title": "Burning Skull",
       "painting.royalrealms.town.title": "Town",
       "advancements.make_history.title": "Make History",
-      "advancements.royal_realms.title": "Royal Realms",
-      "advancements.artifact.title": "Artifact",
-      "item.royalrealms.music_disc_treehopper.desc": "camiidae - treehopper",
       "item.royalrealms.music_disc_tortoise_beetle": "§2Music Disc",
+      "item.royalrealms.music_disc_treehopper.desc": "camiidae - treehopper",
+      "advancements.artifact.title": "Artifact",
+      "advancements.royal_realms.title": "Royal Realms",
       "item.royalrealms.music_disc_uwah_so_temperate.desc": "Toby Fox - Uwa!! So Temperate♫",
       "item.royalrealms.fluorite_necklace": "Fluorite Necklace",
-      "gui.royalrealms.dev_gui.button_survival": "Survival",
       "item.royalrealms.music_disc_bumblebee": "§2Music Disc",
+      "gui.royalrealms.dev_gui.button_survival": "Survival",
       "gui.royalrealms.lore_gui.CustomName": "Sign with custom name?",
       "painting.royalrealms.mist.title": "Mist",
       "advancements.gridworld_adv.title": "Gridworld",
       "advancements.black_knife_adv_10.descr": "Swoon 10 enemies",
       "item.royalrealms.music_disc_born": "Music Disc",
       "death.attack.skull_curse_damage.player": "%1$s died whilst trying to escape %2$s",
+      "item.royalrealms.slot_charm": "Slot Head",
       "advancements.black_knife_adv_50.descr": "Swoon 50 enemies",
       "subtitles.record_glowing_snow": "",
       "painting.royalrealms.overlook.title": "Overlook",
       "item.royalrealms.music_disc_spiny_spider": "§2Music Disc",
       "gui.royalrealms.lore_gui.TimeDataReal": "Add time (real) ?",
       "advancements.paper_printer.descr": "Obtain a sapling patent",
-      "death.attack.lobotomy_damage": "%1$s died",
       "effect.royalrealms.phasing": "Phasing",
       "block.royalrealms.telosteel_ore": "Telosteel Ore",
       "item.royalrealms.music_disc_tv_world.desc": "Toby Fox - TV World",
@@ -6118,17 +6211,18 @@
       "painting.royalrealms.deer.author": "EvaKrusader",
       "gui.royalrealms.lore_gui.Lore": "Add lore",
       "item.royalrealms.corrupted_liquid_bucket": "Corrupted Liquid Bucket",
+      "item.royalrealms.small_wings": "Small Wings",
       "block.royalrealms.olympian_stone": "Olympian Stone",
       "item.royalrealms.fall_breaker_charm": "Fall Breaker Charm",
       "block.royalrealms.vantablack": "Vantablack",
       "subtitles.record_healing": "",
+      "item.royalrealms.music_disc_city_battlefield.desc": "haircuts for men - The City Is My battlefield",
       "item.royalrealms.music_disc_7l_011.desc": "Asutenki - 7L011",
       "item.royalrealms.biryllium": "Biryllium",
       "subtitles.record_butterfly": "",
       "item.royalrealms.telosteel_axe": "Telosteel Axe",
       "item.royalrealms.experience_amulet": "Experience Amulet",
       "death.attack.adrenaline_damage.player": "%1$s died whilst trying to escape %2$s",
-      "item.royalrealms.gridworld": "Gridworld Portal Igniter",
       "item.royalrealms.hole_switch": "Hole Switch",
       "block.royalrealms.gridglass": "Gridglass",
       "item.royalrealms.tungsten": "Tungsten Ingot",
@@ -6152,17 +6246,19 @@
       "painting.royalrealms.lcl.author": "Neon Genesis Evangelion",
       "subtitles.enderlink_boot_rare2": "Connection to Enderlink servers",
       "block.royalrealms.neonium_ore": "Neonium Ore",
-      "death.attack.enderlink_damage.player": "%1$s died whilst trying to escape %2$s",
       "item.royalrealms.chastity_cage_gold": "Chastity Cage Black",
       "gui.royalrealms.lore_gui.TimeDataMC": "Add time (game) ?",
       "painting.royalrealms.lexactose.title": "Lexactose",
       "painting.royalrealms.nefarious.author": "EvaKrusader",
+      "item_group.royalrealms.dev_baubles": "Dev Baubles DO NOT USE",
       "painting.royalrealms.morning.author": "Lilypad",
       "item.royalrealms.biryllium_axe": "Pure Biryllium Axe",
       "advancements.corrupted_blade_adv.title": "Corrupted Blade",
+      "item.royalrealms.slot_back": "Slot Head",
       "item.royalrealms.invisible_ink": "Invisible Ink",
       "item.royalrealms.raw_tungsten": "Raw Tungsten",
       "item.royalrealms.music_disc_healing.desc": "Secamuno - Healing (Album)",
+      "painting.royalrealms.bazinga.title": "Bazinga",
       "item.royalrealms.music_disc_isopod.desc": "camiidae - isopod",
       "advancements.royal_realms.descr": "Be cool enough to own one of the four copies of this mod",
       "advancements.make_history.descr": "Add lore to an item",
@@ -6175,15 +6271,16 @@
       "painting.royalrealms.monochrome.author": "Lilypad",
       "advancements.microgrid_adv.title": "Microgrid",
       "advancements.artifact.descr": "Obtain an artifact",
-      "advancements.freedom.descr": "Remove your Enderlink",
       "painting.royalrealms.confused.title": "Confused",
       "advancements.adrenaline_hard_adv.title": "Adrenaline",
       "gui.royalrealms.grid_overlay.label_not_touch": "not touch unknown things",
+      "painting.royalrealms.antibody.title": "Antibody",
       "trim_material.royalrealms.brightcore_trim_material": "Brightcore",
       "subtitles.record_tortoise_beetle": "",
       "trim_pattern.royalrealms.lustar_trim": "Lust Armor Trim",
       "gui.royalrealms.dev_gui.button_creative": "Creative",
       "item.royalrealms.fix_hole_bucket": "Fix Hole Bucket",
+      "item.royalrealms.slot_necklace": "Slot Head",
       "advancements.tilelands_adv.descr": "Discover the Tilelands",
       "item.royalrealms.telosteel_armor_boots": "Telosteel Boots",
       "item.royalrealms.music_disc_core": "§4Music Disc",
@@ -6191,7 +6288,7 @@
       "painting.royalrealms.bioluminescence.title": "Bioluminescence",
       "block.royalrealms.vantawhite": "Vantawhite",
       "item.royalrealms.telosteel_armor_chestplate": "Telosteel Chestplate",
-      "death.attack.enderlink_damage": "%1$s couldn\u0027t withstand their Enderlink",
+      "painting.royalrealms.antibody.author": "EvaKrusader",
       "subtitles.record_isopod": "",
       "block.royalrealms.olympian_grass": "Olympian Grass",
       "block.royalrealms.gridstone_tiles_slab": "Gridstone Tiles Slab",
@@ -6204,6 +6301,7 @@
       "block.royalrealms.gridstone_slab": "Gridstone Slab",
       "painting.royalrealms.iris.author": "EvaKrusader",
       "item.royalrealms.music_disc_moth": "§2Music Disc",
+      "item.royalrealms.music_disc_city_battlefield": "Music Disc",
       "subtitles.enderlink_msg_rare": "Enderlink notification",
       "block.royalrealms.gridstone_stairs": "Gridstone Stairs",
       "painting.royalrealms.breeze.title": "Breeze",
@@ -6216,7 +6314,6 @@
       "painting.royalrealms.whore.author": "EvaKrusader",
       "painting.royalrealms.town.author": "Lilypad",
       "painting.royalrealms.vitrail.author": "Lilypad",
-      "item.royalrealms.enderlink": "Enderlink",
       "item.royalrealms.starlite_dust": "Starlite",
       "painting.royalrealms.hq.author": "Linkstar",
       "gui.royalrealms.grid_overlay.label_without_emptying": "without emptying",
@@ -6251,9 +6348,9 @@
       "death.attack.divine.player": "%1$s died whilst trying to escape %2$s",
       "item.royalrealms.lust_trim_item": "Smithing Template",
       "item.royalrealms.music_disc_moth.desc": "camiidae - moth",
-      "death.attack.lobotomy_damage.player": "%1$s died whilst trying to escape %2$s",
       "block.royalrealms.biryllium_ore": "Biryllium Ore",
       "painting.royalrealms.deer.title": "Deer",
+      "item.royalrealms.eternal_lantern": "Eternal Lantern",
       "effect.royalrealms.skull_curse_effect": "Skull Curse",
       "item.royalrealms.angel_shot": "Angel Shot",
       "item.royalrealms.corrupted_blade": "§5Corrupted Blade",
@@ -6285,7 +6382,6 @@
       "subtitles.disc_sunlight_blocked": "",
       "enchantment.royalrealms.magnet": "Magnet",
       "item_group.royalrealms.gridworld_tab": "Gridworld",
-      "advancements.freedom.title": "Freedom",
       "fluid.royalrealms.corrupted_liquid": "Corrupted Liquid",
       "painting.royalrealms.iron_doors.author": "Lilypad",
       "gui.royalrealms.lore_gui.button_engrave": "Engrave",
@@ -6296,6 +6392,7 @@
       "painting.royalrealms.eva_freaky_link.title": "Freaky Eva",
       "biome.royalrealms.olympia": "Olympia",
       "advancements.microgrid_adv.descr": "Discover the Microgrid",
+      "item.royalrealms.slot_ring": "Slot Head",
       "advancements.black_knife_adv_10.title": "Roaring",
       "block.royalrealms.starlite_block": "Block of Starlite",
       "item.royalrealms.chastity_cage_black": "Chastity Cage Black",
@@ -6306,13 +6403,14 @@
       "subtitles.swoon": "",
       "block.royalrealms.tungsten_block": "Block of Tungsten",
       "item.royalrealms.music_disc_treehopper": "§2Music Disc",
-      "advancements.neural_augment.title": "Neural Augmentation",
       "block.royalrealms.brightcore_ore": "Brightcore Ore",
       "block.royalrealms.gridportal": "Gridportal",
       "enchantment.royalrealms.hot_touch": "Hot Touch",
       "painting.royalrealms.lactose.author": "Linkstar_",
       "painting.royalrealms.vitrail.title": "Vitrail",
+      "key.royalrealms.double_jump_keybind": "Double Jump Keybind",
       "painting.royalrealms.whore.title": "Whore",
+      "painting.royalrealms.bazinga.author": "Sheldon Cooper",
       "item.royalrealms.telosteel_armor_helmet": "Telosteel Helmet",
       "item.royalrealms.invisible_cloak": "Invisible Cloak",
       "subtitles.crystal_break": "",
@@ -6321,14 +6419,13 @@
       "subtitles.thunderstrike_warning": "",
       "item.royalrealms.music_disc_7l_011": "Music Disc",
       "item.royalrealms.water_armor_helmet": "Water Helmet",
-      "item.royalrealms.lobotomizer": "Lobotomizer",
       "death.attack.adrenaline_damage.item": "%1$s was killed by %2$s using %3$s",
+      "item.royalrealms.slot_head": "Slot Head",
       "block.royalrealms.tungsten_ore": "Tungsten Ore",
       "painting.royalrealms.crab_nebula.title": "Crab Nebula",
       "item.royalrealms.music_disc_tortoise_beetle.desc": "camiidae - tortoise beetle",
       "enchantment.royalrealms.benediction_of_unbreaking": "§aBenediction Of Unbreaking",
       "subtitles.record_core": "",
-      "death.attack.lobotomy_damage.item": "%1$s was killed by %2$s using %3$s",
       "item.royalrealms.telosteel_sword": "Telosteel Sword",
       "enchantment.royalrealms.thunderstrike": "Thunderstrike",
       "painting.royalrealms.neon.title": "Neon",
@@ -6346,6 +6443,8 @@
       "item.royalrealms.cursed_skull": "Cursed Skull",
       "subtitles.record_sunlight_blocked": "",
       "item.royalrealms.lore_item": "Lore Item",
+      "painting.royalrealms.burning_skull.author": "?",
+      "painting.royalrealms.burning_troll.title": "Burning Troll",
       "key.royalrealms.gamemode_switcher": "Gamemode Switcher",
       "painting.royalrealms.bliss.title": "Bliss",
       "block.royalrealms.biryllium_block_refined": "Block of Refined Biryllium",
@@ -6366,6 +6465,7 @@
       "item.royalrealms.telosteel_hoe": "Telosteel Hoe",
       "item.royalrealms.music_disc_weevil.desc": "camiidae - weevil",
       "subtitles.record_scarab": "",
+      "painting.royalrealms.burning_troll.author": "?",
       "item.royalrealms.music_disc_scarab.desc": "camiidae - scarab",
       "painting.royalrealms.lactose.title": "Lactose",
       "item.royalrealms.music_disc_black_knife.desc": "Toby Fox - Black Knife",
@@ -6377,6 +6477,7 @@
       "subtitles.record_weevil": "",
       "block.royalrealms.neonium_block": "Block of Neonium",
       "painting.royalrealms.jinx_friend.title": "Egg Friend",
+      "trim_material.royalrealms.experience_trim": "ExperienceTrim",
       "advancements.adrenaline_adv.title": "Adrenaline",
       "item.royalrealms.music_disc_tv_time.desc": "Toby Fox - It\u0027s TV Time!",
       "item_group.royalrealms.music_discs": "Music Discs",
@@ -6414,6 +6515,23 @@
           {
             "name": "Shadow Cloak",
             "children": []
+          },
+          {
+            "name": "EverLantern",
+            "children": []
+          },
+          {
+            "name": "SmallWings",
+            "children": []
+          },
+          {
+            "name": "Slots",
+            "children": [
+              {
+                "name": "SlotItems",
+                "children": []
+              }
+            ]
           }
         ]
       },
@@ -6491,10 +6609,6 @@
           {
             "name": "Wishing",
             "children": []
-          },
-          {
-            "name": "Enderlink",
-            "children": []
           }
         ]
       },
@@ -6520,6 +6634,10 @@
         "children": [
           {
             "name": "Music for bugs",
+            "children": []
+          },
+          {
+            "name": "TBD",
             "children": []
           }
         ]
@@ -6578,15 +6696,7 @@
             "children": []
           },
           {
-            "name": "Malachite",
-            "children": []
-          },
-          {
             "name": "Neonium",
-            "children": []
-          },
-          {
-            "name": "Spectrolite",
             "children": []
           },
           {
