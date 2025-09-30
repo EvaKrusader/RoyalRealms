@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "royalrealms:block/blue_smooth_sandstone_slab"
+    },
+    "type=top": {
+      "model": "royalrealms:block/blue_smooth_sandstone_slab_top"
+    },
+    "type=double": {
+      "model": "royalrealms:block/blue_smooth_sandstone_slab_full"
+    }
+  }
+}

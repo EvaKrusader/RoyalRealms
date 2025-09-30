@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "royalrealms:block/blue_sandstone_bottom",
+    "up": "royalrealms:block/blue_sandstone_top",
+    "north": "royalrealms:block/blue_sandstone",
+    "east": "royalrealms:block/blue_sandstone",
+    "south": "royalrealms:block/blue_sandstone",
+    "west": "royalrealms:block/blue_sandstone",
+    "particle": "royalrealms:block/blue_sandstone_bottom"
+  },
+  "render_type": "solid"
+}

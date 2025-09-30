@@ -318,5 +318,30 @@
         "stream": true
       }
     ]
+  },
+  "critical_hit": {
+    "subtitle": "subtitles.critical_hit",
+    "sounds": [
+      {
+        "name": "royalrealms:crit1",
+        "stream": false
+      },
+      {
+        "name": "royalrealms:crit2",
+        "stream": false
+      },
+      {
+        "name": "royalrealms:crit3",
+        "stream": false
+      },
+      {
+        "name": "royalrealms:crit4",
+        "stream": false
+      },
+      {
+        "name": "royalrealms:crit5",
+        "stream": false
+      }
+    ]
   }
 }

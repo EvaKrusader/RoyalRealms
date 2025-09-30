@@ -4,13 +4,13 @@
   "definition": {
     "name": "Olympia",
     "groundBlock": {
-      "value": "CUSTOM:OlympianGrass"
+      "value": "Blocks.GRASS"
     },
     "undergroundBlock": {
-      "value": "CUSTOM:OlympianStone"
+      "value": "Blocks.STONE#0"
     },
     "underwaterBlock": {
-      "value": "CUSTOM:OlympianStone"
+      "value": "Blocks.GRAVEL"
     },
     "grassColor": {
       "value": -11776,

@@ -33,7 +33,7 @@
         "subtract": false
       }
     ],
-    "name": "Gridstone Block",
+    "name": "Tileable Gridstone Block",
     "specialInformation": {
       "fixedValue": []
     },
@@ -42,9 +42,6 @@
     "hasGravity": false,
     "isWaterloggable": false,
     "creativeTabs": [
-      {
-        "value": "BUILDING_BLOCKS"
-      },
       {
         "value": "CUSTOM:GridworldTab"
       }

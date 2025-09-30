@@ -1,0 +1,12 @@
+{
+  "mappings": {
+    "default": {
+      "map": {
+        "0": "boomblock_tnt",
+        "1": "boomblock_grid",
+        "2": "boomblock_grid_side"
+      },
+      "name": "default"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "mappings": {
+    "default": {
+      "map": {
+        "0": "boomblock_shell",
+        "1": "boomblock_tnt",
+        "2": "boomblock_core",
+        "3": "boomblock_sidelight",
+        "4": "boomblock_light",
+        "missing": ""
+      },
+      "name": "default"
+    }
+  }
+}

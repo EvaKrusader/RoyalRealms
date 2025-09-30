@@ -29,9 +29,9 @@ public class FluoriteOreFeatureAdditionalGenerationConditionProcedure {
 			}
 			sx = sx + 1;
 		}
-		if (found == false) {
-			return true;
+		if (found == true) {
+			return false;
 		}
-		return false;
+		return true;
 	}
 }

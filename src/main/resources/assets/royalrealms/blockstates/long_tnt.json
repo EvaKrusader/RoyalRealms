@@ -1,0 +1,27 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "royalrealms:block/long_tnt"
+    },
+    "facing=east": {
+      "model": "royalrealms:block/long_tnt",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "royalrealms:block/long_tnt",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "royalrealms:block/long_tnt",
+      "y": 270
+    },
+    "facing=up": {
+      "model": "royalrealms:block/long_tnt",
+      "x": 270
+    },
+    "facing=down": {
+      "model": "royalrealms:block/long_tnt",
+      "x": 90
+    }
+  }
+}

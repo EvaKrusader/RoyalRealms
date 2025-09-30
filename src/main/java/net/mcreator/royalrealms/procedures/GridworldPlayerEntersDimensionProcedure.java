@@ -5,6 +5,8 @@ import net.minecraft.world.phys.Vec2;
 import net.minecraft.world.level.LevelAccessor;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.entity.Entity;
+import net.minecraft.util.RandomSource;
+import net.minecraft.util.Mth;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.resources.ResourceLocation;
@@ -15,6 +17,7 @@ import net.minecraft.commands.CommandSource;
 import net.minecraft.advancements.AdvancementProgress;
 import net.minecraft.advancements.Advancement;
 
+import net.mcreator.royalrealms.network.RoyalrealmsModVariables;
 import net.mcreator.royalrealms.init.RoyalrealmsModBlocks;
 import net.mcreator.royalrealms.RoyalrealmsMod;
 
@@ -26,6 +29,22 @@ public class GridworldPlayerEntersDimensionProcedure {
 		if (entity == null)
 			return;
 		List<Object> spawnRandol = new ArrayList<>();
+		{
+			double _setval = Mth.nextInt(RandomSource.create(), 3, 7);
+			entity.getCapability(RoyalrealmsModVariables.PLAYER_VARIABLES_CAPABILITY, null).ifPresent(capability -> {
+				capability.gridworldRandomOVL = _setval;
+				capability.syncPlayerVariables(entity);
+			});
+		}
+		RoyalrealmsMod.queueServerWork((int) ((entity.getCapability(RoyalrealmsModVariables.PLAYER_VARIABLES_CAPABILITY, null).orElse(new RoyalrealmsModVariables.PlayerVariables())).gridworldRandomOVL * 20), () -> {
+			{
+				double _setval = 0;
+				entity.getCapability(RoyalrealmsModVariables.PLAYER_VARIABLES_CAPABILITY, null).ifPresent(capability -> {
+					capability.gridworldRandomOVL = _setval;
+					capability.syncPlayerVariables(entity);
+				});
+			}
+		});
 		if (entity instanceof Player _player)
 			_player.getInventory().clearContent();
 		if (entity instanceof ServerPlayer _player) {
@@ -48,5 +67,21 @@ public class GridworldPlayerEntersDimensionProcedure {
 			if (_ent instanceof ServerPlayer _serverPlayer)
 				_serverPlayer.connection.teleport(0, 5, 0, _ent.getYRot(), _ent.getXRot());
 		}
+		RoyalrealmsMod.queueServerWork(5, () -> {
+			{
+				Entity _ent = entity;
+				if (!_ent.level().isClientSide() && _ent.getServer() != null) {
+					_ent.getServer().getCommands().performPrefixedCommand(new CommandSourceStack(CommandSource.NULL, _ent.position(), _ent.getRotationVector(), _ent.level() instanceof ServerLevel ? (ServerLevel) _ent.level() : null, 4,
+							_ent.getName().getString(), _ent.getDisplayName(), _ent.level().getServer(), _ent), "stopsound @s * minecraft:block.portal.travel");
+				}
+			}
+			{
+				Entity _ent = entity;
+				if (!_ent.level().isClientSide() && _ent.getServer() != null) {
+					_ent.getServer().getCommands().performPrefixedCommand(new CommandSourceStack(CommandSource.NULL, _ent.position(), _ent.getRotationVector(), _ent.level() instanceof ServerLevel ? (ServerLevel) _ent.level() : null, 4,
+							_ent.getName().getString(), _ent.getDisplayName(), _ent.level().getServer(), _ent), "stopsound @s * minecraft:block.portal.trigger");
+				}
+			}
+		});
 	}
 }

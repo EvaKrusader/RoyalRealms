@@ -30,6 +30,7 @@ import net.mcreator.royalrealms.block.OlympianGrassBlock;
 import net.mcreator.royalrealms.block.ObsidianGlassBlock;
 import net.mcreator.royalrealms.block.NeoniumOreBlock;
 import net.mcreator.royalrealms.block.NeoniumBlockBlock;
+import net.mcreator.royalrealms.block.LongTntBlock;
 import net.mcreator.royalrealms.block.GridstoneTilesStairsBlock;
 import net.mcreator.royalrealms.block.GridstoneTilesSlabBlock;
 import net.mcreator.royalrealms.block.GridstoneTilesBlock;
@@ -51,6 +52,17 @@ import net.mcreator.royalrealms.block.CorruptedLiquidBlock;
 import net.mcreator.royalrealms.block.ByrilliumBlockRefinedBlock;
 import net.mcreator.royalrealms.block.BrightcoreOreBlock;
 import net.mcreator.royalrealms.block.BrightcoreBlockBlock;
+import net.mcreator.royalrealms.block.BlueSmoothSandstoneStairsBlock;
+import net.mcreator.royalrealms.block.BlueSmoothSandstoneSlabBlock;
+import net.mcreator.royalrealms.block.BlueSmoothSandstoneBlock;
+import net.mcreator.royalrealms.block.BlueSandstoneWallBlock;
+import net.mcreator.royalrealms.block.BlueSandstoneStairsBlock;
+import net.mcreator.royalrealms.block.BlueSandstoneSlabBlock;
+import net.mcreator.royalrealms.block.BlueSandstoneBlock;
+import net.mcreator.royalrealms.block.BlueSandBlock;
+import net.mcreator.royalrealms.block.BlueCutSandstoneSlabBlock;
+import net.mcreator.royalrealms.block.BlueCutSandstoneBlock;
+import net.mcreator.royalrealms.block.BlueChiseledSandstoneBlock;
 import net.mcreator.royalrealms.block.BirylliumOreBlock;
 import net.mcreator.royalrealms.block.BirylliumBlockBlock;
 import net.mcreator.royalrealms.RoyalrealmsMod;
@@ -96,6 +108,18 @@ public class RoyalrealmsModBlocks {
 	public static final RegistryObject<Block> GRIDGLASS_TILES = REGISTRY.register("gridglass_tiles", () -> new GridglassTilesBlock());
 	public static final RegistryObject<Block> GRIDSTONE_BLOCK_TILE = REGISTRY.register("gridstone_block_tile", () -> new GridstoneBlockTileBlock());
 	public static final RegistryObject<Block> CORRUPTED_LIQUID = REGISTRY.register("corrupted_liquid", () -> new CorruptedLiquidBlock());
+	public static final RegistryObject<Block> LONG_TNT = REGISTRY.register("long_tnt", () -> new LongTntBlock());
+	public static final RegistryObject<Block> BLUE_SAND = REGISTRY.register("blue_sand", () -> new BlueSandBlock());
+	public static final RegistryObject<Block> BLUE_SANDSTONE = REGISTRY.register("blue_sandstone", () -> new BlueSandstoneBlock());
+	public static final RegistryObject<Block> BLUE_SANDSTONE_STAIRS = REGISTRY.register("blue_sandstone_stairs", () -> new BlueSandstoneStairsBlock());
+	public static final RegistryObject<Block> BLUE_SANDSTONE_SLAB = REGISTRY.register("blue_sandstone_slab", () -> new BlueSandstoneSlabBlock());
+	public static final RegistryObject<Block> BLUE_SANDSTONE_WALL = REGISTRY.register("blue_sandstone_wall", () -> new BlueSandstoneWallBlock());
+	public static final RegistryObject<Block> BLUE_CHISELED_SANDSTONE = REGISTRY.register("blue_chiseled_sandstone", () -> new BlueChiseledSandstoneBlock());
+	public static final RegistryObject<Block> BLUE_CUT_SANDSTONE = REGISTRY.register("blue_cut_sandstone", () -> new BlueCutSandstoneBlock());
+	public static final RegistryObject<Block> BLUE_CUT_SANDSTONE_SLAB = REGISTRY.register("blue_cut_sandstone_slab", () -> new BlueCutSandstoneSlabBlock());
+	public static final RegistryObject<Block> BLUE_SMOOTH_SANDSTONE = REGISTRY.register("blue_smooth_sandstone", () -> new BlueSmoothSandstoneBlock());
+	public static final RegistryObject<Block> BLUE_SMOOTH_SANDSTONE_STAIRS = REGISTRY.register("blue_smooth_sandstone_stairs", () -> new BlueSmoothSandstoneStairsBlock());
+	public static final RegistryObject<Block> BLUE_SMOOTH_SANDSTONE_SLAB = REGISTRY.register("blue_smooth_sandstone_slab", () -> new BlueSmoothSandstoneSlabBlock());
 
 	// Start of user code block custom blocks
 	// End of user code block custom blocks

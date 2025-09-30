@@ -1,0 +1,11 @@
+{
+  "parent": "royalrealms:custom/boomblock_normal",
+  "textures": {
+    "all": "royalrealms:block/boomblock_tnt",
+    "particle": "royalrealms:block/boomblock_tnt",
+    "0": "royalrealms:block/boomblock_tnt",
+    "1": "royalrealms:block/boomblock_grid",
+    "2": "royalrealms:block/boomblock_grid_side"
+  },
+  "render_type": "solid"
+}

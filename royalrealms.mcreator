@@ -5607,6 +5607,611 @@
         ]
       },
       "path": "~/Curio/Slots/SlotItems"
+    },
+    {
+      "name": "TestBlockForCommand",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "test_block_for_command",
+      "metadata": {
+        "return_type": "logic",
+        "files": [
+          "src/main/java/net/mcreator/royalrealms/procedures/TestBlockForCommandProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "arguments",
+            "type": "cmdcontext"
+          },
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      },
+      "path": "~/Dev"
+    },
+    {
+      "name": "TestBlockFor",
+      "type": "command",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "test_block_for",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/royalrealms/command/TestBlockForCommand.java"
+        ]
+      },
+      "path": "~/Dev"
+    },
+    {
+      "name": "SlotBelt",
+      "type": "curiosbauble",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "slot_belt",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/royalrealms/item/SlotBeltItem.java",
+          "src/main/resources/assets/royalrealms/models/item/slot_belt.json"
+        ]
+      },
+      "path": "~/Curio/Slots/SlotItems"
+    },
+    {
+      "name": "EnderCore",
+      "type": "curiosbauble",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "ender_core",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/royalrealms/models/item/ender_core.json",
+          "src/main/java/net/mcreator/royalrealms/item/EnderCoreItem.java"
+        ]
+      },
+      "path": "~/Curio/EnderCore"
+    },
+    {
+      "name": "EnderCoreHurtProc",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "ender_core_hurt_proc",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/royalrealms/procedures/EnderCoreHurtProcProcedure.java"
+        ],
+        "dependencies": []
+      },
+      "path": "~/Curio/EnderCore"
+    },
+    {
+      "name": "ChiselRightclickedOnBlock",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "chisel_rightclicked_on_block",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/royalrealms/procedures/ChiselRightclickedOnBlockProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "blockstate",
+            "type": "blockstate"
+          },
+          {
+            "name": "itemstack",
+            "type": "itemstack"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      },
+      "path": "~/Curio/Chastity Cage"
+    },
+    {
+      "name": "Chisel",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "chisel",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/royalrealms/models/item/chisel.json",
+          "src/main/java/net/mcreator/royalrealms/item/ChiselItem.java"
+        ]
+      },
+      "path": "~/Curio/Chastity Cage"
+    },
+    {
+      "name": "ChiselRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "chisel_recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/royalrealms/recipes/chisel_recipe.json"
+        ]
+      },
+      "path": "~/Curio/Chastity Cage"
+    },
+    {
+      "name": "ChastityCageIron",
+      "type": "curiosbauble",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "chastity_cage_iron",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/royalrealms/client/renderer/ChastityCageIronRenderer.java",
+          "src/main/java/net/mcreator/royalrealms/item/ChastityCageIronItem.java",
+          "src/main/resources/assets/royalrealms/models/item/chastity_cage_iron.json"
+        ]
+      },
+      "path": "~/Curio/Chastity Cage"
+    },
+    {
+      "name": "ChastityCages",
+      "type": "tab",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "chastity_cages",
+      "metadata": {
+        "files": []
+      },
+      "path": "~/Curio/Chastity Cage"
+    },
+    {
+      "name": "ObsidianNugget",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "obsidian_nugget",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/royalrealms/item/ObsidianNuggetItem.java",
+          "src/main/resources/assets/royalrealms/models/item/obsidian_nugget.json"
+        ]
+      },
+      "path": "~/Curio/Chastity Cage"
+    },
+    {
+      "name": "EmeraldNugget",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "emerald_nugget",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/royalrealms/models/item/emerald_nugget.json",
+          "src/main/java/net/mcreator/royalrealms/item/EmeraldNuggetItem.java"
+        ]
+      },
+      "path": "~/Curio/Chastity Cage"
+    },
+    {
+      "name": "LongTnt",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "long_tnt",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/royalrealms/blockstates/long_tnt.json",
+          "src/main/resources/assets/royalrealms/models/item/long_tnt.json",
+          "src/main/java/net/mcreator/royalrealms/block/LongTntBlock.java",
+          "src/main/resources/assets/royalrealms/models/block/long_tnt.json",
+          "src/main/resources/data/royalrealms/loot_tables/blocks/long_tnt.json"
+        ]
+      },
+      "path": "~/Blocks/BoomBlock"
+    },
+    {
+      "name": "LongTntRedstoneOn",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "long_tnt_redstone_on",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/royalrealms/procedures/LongTntRedstoneOnProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "blockstate",
+            "type": "blockstate"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      },
+      "path": "~/Blocks/BoomBlock"
+    },
+    {
+      "name": "LongTNTRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "long_tnt_recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/royalrealms/recipes/long_tnt_recipe.json"
+        ]
+      },
+      "path": "~/Blocks/BoomBlock"
+    },
+    {
+      "name": "WishingStarRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "wishing_star_recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/royalrealms/recipes/wishing_star_recipe.json"
+        ]
+      },
+      "path": "~/Recipes"
+    },
+    {
+      "name": "WhenPlayerKilledHead",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "when_player_killed_head",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/royalrealms/procedures/WhenPlayerKilledHeadProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "sourceentity",
+            "type": "entity"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      },
+      "path": "~/Features"
+    },
+    {
+      "name": "Hypatia",
+      "type": "biome",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "hypatia",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/royalrealms/worldgen/biome/hypatia.json",
+          "src/main/resources/data/royalrealms/worldgen/configured_feature/hypatia_tree.json",
+          "src/main/resources/data/royalrealms/worldgen/placed_feature/hypatia_tree.json"
+        ]
+      },
+      "path": "~/Biomes"
+    },
+    {
+      "name": "BlueSand",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "blue_sand",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/royalrealms/models/block/blue_sand.json",
+          "src/main/resources/data/royalrealms/loot_tables/blocks/blue_sand.json",
+          "src/main/resources/assets/royalrealms/blockstates/blue_sand.json",
+          "src/main/java/net/mcreator/royalrealms/block/BlueSandBlock.java",
+          "src/main/resources/assets/royalrealms/models/item/blue_sand.json"
+        ]
+      },
+      "path": "~/Biomes"
+    },
+    {
+      "name": "BlueSandstone",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "blue_sandstone",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/royalrealms/loot_tables/blocks/blue_sandstone.json",
+          "src/main/resources/assets/royalrealms/blockstates/blue_sandstone.json",
+          "src/main/resources/assets/royalrealms/models/block/blue_sandstone.json",
+          "src/main/java/net/mcreator/royalrealms/block/BlueSandstoneBlock.java",
+          "src/main/resources/assets/royalrealms/models/item/blue_sandstone.json"
+        ]
+      },
+      "path": "~/Biomes"
+    },
+    {
+      "name": "BlueSandstoneStairs",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "blue_sandstone_stairs",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/royalrealms/blockstates/blue_sandstone_stairs.json",
+          "src/main/resources/assets/royalrealms/models/block/blue_sandstone_stairs_inner.json",
+          "src/main/java/net/mcreator/royalrealms/block/BlueSandstoneStairsBlock.java",
+          "src/main/resources/data/royalrealms/loot_tables/blocks/blue_sandstone_stairs.json",
+          "src/main/resources/assets/royalrealms/models/block/blue_sandstone_stairs.json",
+          "src/main/resources/assets/royalrealms/models/item/blue_sandstone_stairs.json",
+          "src/main/resources/assets/royalrealms/models/block/blue_sandstone_stairs_outer.json"
+        ]
+      },
+      "path": "~/Biomes"
+    },
+    {
+      "name": "BlueSandstoneSlab",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "blue_sandstone_slab",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/royalrealms/block/BlueSandstoneSlabBlock.java",
+          "src/main/resources/assets/royalrealms/models/block/blue_sandstone_slab_top.json",
+          "src/main/resources/assets/royalrealms/models/block/blue_sandstone_slab_full.json",
+          "src/main/resources/data/royalrealms/loot_tables/blocks/blue_sandstone_slab.json",
+          "src/main/resources/assets/royalrealms/models/item/blue_sandstone_slab.json",
+          "src/main/resources/assets/royalrealms/blockstates/blue_sandstone_slab.json",
+          "src/main/resources/assets/royalrealms/models/block/blue_sandstone_slab.json"
+        ]
+      },
+      "path": "~/Biomes"
+    },
+    {
+      "name": "BlueSandstoneWall",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "blue_sandstone_wall",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/royalrealms/loot_tables/blocks/blue_sandstone_wall.json",
+          "src/main/resources/assets/royalrealms/models/item/blue_sandstone_wall.json",
+          "src/main/resources/assets/royalrealms/models/block/blue_sandstone_wall_side_tall.json",
+          "src/main/resources/assets/royalrealms/models/block/blue_sandstone_wall.json",
+          "src/main/java/net/mcreator/royalrealms/block/BlueSandstoneWallBlock.java",
+          "src/main/resources/assets/royalrealms/models/block/blue_sandstone_wall_inventory.json",
+          "src/main/resources/assets/royalrealms/blockstates/blue_sandstone_wall.json",
+          "src/main/resources/assets/royalrealms/models/block/blue_sandstone_wall_post.json"
+        ]
+      },
+      "path": "~/Biomes"
+    },
+    {
+      "name": "BlueChiseledSandstone",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "blue_chiseled_sandstone",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/royalrealms/models/item/blue_chiseled_sandstone.json",
+          "src/main/java/net/mcreator/royalrealms/block/BlueChiseledSandstoneBlock.java",
+          "src/main/resources/assets/royalrealms/models/block/blue_chiseled_sandstone.json",
+          "src/main/resources/data/royalrealms/loot_tables/blocks/blue_chiseled_sandstone.json",
+          "src/main/resources/assets/royalrealms/blockstates/blue_chiseled_sandstone.json"
+        ]
+      },
+      "path": "~/Biomes"
+    },
+    {
+      "name": "BlueCutSandstone",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "blue_cut_sandstone",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/royalrealms/loot_tables/blocks/blue_cut_sandstone.json",
+          "src/main/resources/assets/royalrealms/models/item/blue_cut_sandstone.json",
+          "src/main/resources/assets/royalrealms/models/block/blue_cut_sandstone.json",
+          "src/main/java/net/mcreator/royalrealms/block/BlueCutSandstoneBlock.java",
+          "src/main/resources/assets/royalrealms/blockstates/blue_cut_sandstone.json"
+        ]
+      },
+      "path": "~/Biomes"
+    },
+    {
+      "name": "BlueCutSandstoneSlab",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "blue_cut_sandstone_slab",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/royalrealms/models/block/blue_cut_sandstone_slab.json",
+          "src/main/java/net/mcreator/royalrealms/block/BlueCutSandstoneSlabBlock.java",
+          "src/main/resources/assets/royalrealms/models/block/blue_cut_sandstone_slab_top.json",
+          "src/main/resources/assets/royalrealms/models/block/blue_cut_sandstone_slab_full.json",
+          "src/main/resources/assets/royalrealms/models/item/blue_cut_sandstone_slab.json",
+          "src/main/resources/data/royalrealms/loot_tables/blocks/blue_cut_sandstone_slab.json",
+          "src/main/resources/assets/royalrealms/blockstates/blue_cut_sandstone_slab.json"
+        ]
+      },
+      "path": "~/Biomes"
+    },
+    {
+      "name": "BlueSmoothSandstone",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "blue_smooth_sandstone",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/royalrealms/block/BlueSmoothSandstoneBlock.java",
+          "src/main/resources/assets/royalrealms/models/item/blue_smooth_sandstone.json",
+          "src/main/resources/assets/royalrealms/models/block/blue_smooth_sandstone.json",
+          "src/main/resources/data/royalrealms/loot_tables/blocks/blue_smooth_sandstone.json",
+          "src/main/resources/assets/royalrealms/blockstates/blue_smooth_sandstone.json"
+        ]
+      },
+      "path": "~/Biomes"
+    },
+    {
+      "name": "BlueSmoothSandstoneStairs",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "blue_smooth_sandstone_stairs",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/royalrealms/models/item/blue_smooth_sandstone_stairs.json",
+          "src/main/resources/assets/royalrealms/blockstates/blue_smooth_sandstone_stairs.json",
+          "src/main/resources/assets/royalrealms/models/block/blue_smooth_sandstone_stairs_inner.json",
+          "src/main/resources/assets/royalrealms/models/block/blue_smooth_sandstone_stairs_outer.json",
+          "src/main/java/net/mcreator/royalrealms/block/BlueSmoothSandstoneStairsBlock.java",
+          "src/main/resources/assets/royalrealms/models/block/blue_smooth_sandstone_stairs.json",
+          "src/main/resources/data/royalrealms/loot_tables/blocks/blue_smooth_sandstone_stairs.json"
+        ]
+      },
+      "path": "~/Biomes"
+    },
+    {
+      "name": "BlueSmoothSandstoneSlab",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "blue_smooth_sandstone_slab",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/royalrealms/block/BlueSmoothSandstoneSlabBlock.java",
+          "src/main/resources/assets/royalrealms/models/block/blue_smooth_sandstone_slab_top.json",
+          "src/main/resources/assets/royalrealms/models/block/blue_smooth_sandstone_slab.json",
+          "src/main/resources/data/royalrealms/loot_tables/blocks/blue_smooth_sandstone_slab.json",
+          "src/main/resources/assets/royalrealms/models/item/blue_smooth_sandstone_slab.json",
+          "src/main/resources/assets/royalrealms/blockstates/blue_smooth_sandstone_slab.json",
+          "src/main/resources/assets/royalrealms/models/block/blue_smooth_sandstone_slab_full.json"
+        ]
+      },
+      "path": "~/Biomes"
+    },
+    {
+      "name": "PleaseHoldOVL",
+      "type": "overlay",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "please_hold_ovl",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/royalrealms/client/screens/PleaseHoldOVLOverlay.java"
+        ]
+      },
+      "path": "~/Gridworld"
+    },
+    {
+      "name": "PleaseHoldOVLDisplayOverlayIngame",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "please_hold_ovl_display_overlay_ingame",
+      "metadata": {
+        "return_type": "logic",
+        "files": [
+          "src/main/java/net/mcreator/royalrealms/procedures/PleaseHoldOVLDisplayOverlayIngameProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      },
+      "path": "~/Gridworld"
+    },
+    {
+      "name": "PleaseHoldOVLRandom",
+      "type": "overlay",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "please_hold_ovl_random",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/royalrealms/client/screens/PleaseHoldOVLRandomOverlay.java"
+        ]
+      },
+      "path": "~/Gridworld"
+    },
+    {
+      "name": "PleaseHoldOVLRandomDisplayOverlayIngame",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "please_hold_ovl_random_display_overlay_ingame",
+      "metadata": {
+        "return_type": "logic",
+        "files": [
+          "src/main/java/net/mcreator/royalrealms/procedures/PleaseHoldOVLRandomDisplayOverlayIngameProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      },
+      "path": "~/Gridworld"
     }
   ],
   "variable_elements": [
@@ -5684,6 +6289,12 @@
     },
     {
       "name": "DoubleJumpLock",
+      "type": "number",
+      "scope": "player_lifetime",
+      "value": "0"
+    },
+    {
+      "name": "gridworldRandomOVL",
       "type": "number",
       "scope": "player_lifetime",
       "value": "0"
@@ -5953,6 +6564,18 @@
       ],
       "category": "record",
       "subtitle": ""
+    },
+    {
+      "name": "critical_hit",
+      "files": [
+        "crit1",
+        "crit2",
+        "crit3",
+        "crit4",
+        "crit5"
+      ],
+      "category": "player",
+      "subtitle": "Critical Hit"
     }
   ],
   "tag_elements": {
@@ -5997,6 +6620,9 @@
       "CUSTOM:WeirdTrimItem"
     ],
     "BLOCKS:minecraft:slabs": [
+      "~CUSTOM:BlueSmoothSandstoneSlab",
+      "~CUSTOM:BlueCutSandstoneSlab",
+      "~CUSTOM:BlueSandstoneSlab",
       "~CUSTOM:GridstoneTilesSlab",
       "~CUSTOM:GridstoneSlab"
     ],
@@ -6005,6 +6631,8 @@
       "~CUSTOM:TelosteelAxe"
     ],
     "BLOCKS:minecraft:stairs": [
+      "~CUSTOM:BlueSmoothSandstoneStairs",
+      "~CUSTOM:BlueSandstoneStairs",
       "~CUSTOM:GridstoneTilesStairs",
       "~CUSTOM:GridstoneStairs"
     ],
@@ -6034,6 +6662,7 @@
       "~CUSTOM:TelosteelBlock"
     ],
     "BLOCKS:minecraft:needs_diamond_tool": [
+      "~CUSTOM:LongTnt",
       "~CUSTOM:ObsidianGlass",
       "~CUSTOM:TelosteelOre"
     ],
@@ -6092,6 +6721,17 @@
       "CUSTOM:OlympianGrass"
     ],
     "BLOCKS:minecraft:mineable/pickaxe": [
+      "~CUSTOM:BlueSmoothSandstoneSlab",
+      "~CUSTOM:BlueSmoothSandstoneStairs",
+      "~CUSTOM:BlueSmoothSandstone",
+      "~CUSTOM:BlueCutSandstoneSlab",
+      "~CUSTOM:BlueCutSandstone",
+      "~CUSTOM:BlueChiseledSandstone",
+      "~CUSTOM:BlueSandstoneWall",
+      "~CUSTOM:BlueSandstoneSlab",
+      "~CUSTOM:BlueSandstoneStairs",
+      "~CUSTOM:BlueSandstone",
+      "~CUSTOM:LongTnt",
       "~CUSTOM:ByrilliumBlockRefined",
       "~CUSTOM:BirylliumBlock",
       "~CUSTOM:BirylliumOre",
@@ -6130,6 +6770,12 @@
       "Blocks.STAINED_GLASS#14",
       "Blocks.STAINED_GLASS#15"
     ],
+    "BLOCKS:minecraft:mineable/shovel": [
+      "~CUSTOM:BlueSand"
+    ],
+    "BLOCKS:minecraft:walls": [
+      "~CUSTOM:BlueSandstoneWall"
+    ],
     "ITEMS:minecraft:shovels": [
       "~CUSTOM:TelosteelShovel"
     ],
@@ -6164,6 +6810,7 @@
   "language_map": {
     "en_us": {
       "block.royalrealms.gridstone": "Gridstone",
+      "block.royalrealms.blue_chiseled_sandstone": "Blue Chiseled Sandstone",
       "painting.royalrealms.ice_cube.author": "Lilypad",
       "painting.royalrealms.ice_cube.title": "Ice Cube",
       "item.royalrealms.black_knife": "Black Knife",
@@ -6183,10 +6830,10 @@
       "painting.royalrealms.burning_skull.title": "Burning Skull",
       "painting.royalrealms.town.title": "Town",
       "advancements.make_history.title": "Make History",
-      "item.royalrealms.music_disc_tortoise_beetle": "§2Music Disc",
-      "item.royalrealms.music_disc_treehopper.desc": "camiidae - treehopper",
-      "advancements.artifact.title": "Artifact",
       "advancements.royal_realms.title": "Royal Realms",
+      "advancements.artifact.title": "Artifact",
+      "item.royalrealms.music_disc_treehopper.desc": "camiidae - treehopper",
+      "item.royalrealms.music_disc_tortoise_beetle": "§2Music Disc",
       "item.royalrealms.music_disc_uwah_so_temperate.desc": "Toby Fox - Uwa!! So Temperate♫",
       "item.royalrealms.fluorite_necklace": "Fluorite Necklace",
       "item.royalrealms.music_disc_bumblebee": "§2Music Disc",
@@ -6199,6 +6846,7 @@
       "death.attack.skull_curse_damage.player": "%1$s died whilst trying to escape %2$s",
       "item.royalrealms.slot_charm": "Slot Head",
       "advancements.black_knife_adv_50.descr": "Swoon 50 enemies",
+      "block.royalrealms.blue_sandstone_stairs": "Blue Sandstone Stairs",
       "subtitles.record_glowing_snow": "",
       "painting.royalrealms.overlook.title": "Overlook",
       "item.royalrealms.music_disc_spiny_spider": "§2Music Disc",
@@ -6218,6 +6866,7 @@
       "subtitles.record_healing": "",
       "item.royalrealms.music_disc_city_battlefield.desc": "haircuts for men - The City Is My battlefield",
       "item.royalrealms.music_disc_7l_011.desc": "Asutenki - 7L011",
+      "block.royalrealms.blue_sandstone_wall": "Blue Sandstone Wall",
       "item.royalrealms.biryllium": "Biryllium",
       "subtitles.record_butterfly": "",
       "item.royalrealms.telosteel_axe": "Telosteel Axe",
@@ -6233,8 +6882,10 @@
       "advancements.day_10.title": "Day 10",
       "effect.royalrealms.adrenaline": "Adrenaline",
       "subtitles.enderlink_msg3": "Enderlink notification",
+      "block.royalrealms.blue_sand": "Blue Sand",
       "item.royalrealms.telosteel_armor_leggings": "Telosteel Leggings",
       "death.attack.swoon": "%1$s died",
+      "item.royalrealms.chastity_cage_iron": "Iron Chastity Cage",
       "painting.royalrealms.jinx.title": "Egg Ponderer",
       "subtitles.record_black_knife": "",
       "trim_pattern.royalrealms.weird_trim": "Weird Armor Trim",
@@ -6246,7 +6897,7 @@
       "painting.royalrealms.lcl.author": "Neon Genesis Evangelion",
       "subtitles.enderlink_boot_rare2": "Connection to Enderlink servers",
       "block.royalrealms.neonium_ore": "Neonium Ore",
-      "item.royalrealms.chastity_cage_gold": "Chastity Cage Black",
+      "item.royalrealms.chastity_cage_gold": "Gold Chastity Cage",
       "gui.royalrealms.lore_gui.TimeDataMC": "Add time (game) ?",
       "painting.royalrealms.lexactose.title": "Lexactose",
       "painting.royalrealms.nefarious.author": "EvaKrusader",
@@ -6254,6 +6905,7 @@
       "painting.royalrealms.morning.author": "Lilypad",
       "item.royalrealms.biryllium_axe": "Pure Biryllium Axe",
       "advancements.corrupted_blade_adv.title": "Corrupted Blade",
+      "block.royalrealms.blue_cut_sandstone_slab": "Blue Cut Sandstone Slab",
       "item.royalrealms.slot_back": "Slot Head",
       "item.royalrealms.invisible_ink": "Invisible Ink",
       "item.royalrealms.raw_tungsten": "Raw Tungsten",
@@ -6263,7 +6915,8 @@
       "advancements.royal_realms.descr": "Be cool enough to own one of the four copies of this mod",
       "advancements.make_history.descr": "Add lore to an item",
       "block.royalrealms.fluorite_block": "Block of Fluorite",
-      "block.royalrealms.gridstone_block_tile": "Gridstone Block",
+      "block.royalrealms.gridstone_block_tile": "Tileable Gridstone Block",
+      "block.royalrealms.blue_smooth_sandstone": "Blue Smooth Sandstone",
       "painting.royalrealms.morning.title": "Morning",
       "death.attack.divine": "%1$s died",
       "block.royalrealms.gridglass_block": "Gridglass Block",
@@ -6273,8 +6926,10 @@
       "advancements.artifact.descr": "Obtain an artifact",
       "painting.royalrealms.confused.title": "Confused",
       "advancements.adrenaline_hard_adv.title": "Adrenaline",
+      "item.royalrealms.slot_belt": "Slot Head",
       "gui.royalrealms.grid_overlay.label_not_touch": "not touch unknown things",
       "painting.royalrealms.antibody.title": "Antibody",
+      "item.royalrealms.ender_core": "Ender Core",
       "trim_material.royalrealms.brightcore_trim_material": "Brightcore",
       "subtitles.record_tortoise_beetle": "",
       "trim_pattern.royalrealms.lustar_trim": "Lust Armor Trim",
@@ -6292,8 +6947,10 @@
       "subtitles.record_isopod": "",
       "block.royalrealms.olympian_grass": "Olympian Grass",
       "block.royalrealms.gridstone_tiles_slab": "Gridstone Tiles Slab",
+      "block.royalrealms.long_tnt": "Long TNT",
       "painting.royalrealms.house.title": "House",
       "advancements.entomologist.descr": "Get all the music discs from the \"music for bugs\" series",
+      "block.royalrealms.blue_smooth_sandstone_slab": "Blue Smooth Sandstone Slab",
       "item.royalrealms.music_disc_isopod": "§2Music Disc",
       "item.royalrealms.wishing_star": "Wishing Star",
       "gui.royalrealms.dev_gui.button_spectator": "Spectator",
@@ -6312,6 +6969,7 @@
       "enchantment.royalrealms.wind_blast": "Wind Blast",
       "subtitles.record_tv_world": "",
       "painting.royalrealms.whore.author": "EvaKrusader",
+      "block.royalrealms.blue_sandstone_slab": "Blue Sandstone Slab",
       "painting.royalrealms.town.author": "Lilypad",
       "painting.royalrealms.vitrail.author": "Lilypad",
       "item.royalrealms.starlite_dust": "Starlite",
@@ -6330,6 +6988,7 @@
       "biome.royalrealms.tilelands": "Tilelands",
       "advancements.corrupted_blade_adv.descr": "Open a Gridworld portal",
       "advancements.all_bark.descr": "Strip 50 logs",
+      "block.royalrealms.blue_cut_sandstone": "Blue Cut Sandstone",
       "painting.royalrealms.midnight_sky.author": "Lilypad",
       "painting.royalrealms.breeze.author": "Lilypad",
       "block.royalrealms.gridlight_block": "Gridlight Block",
@@ -6338,6 +6997,7 @@
       "item.royalrealms.weird_trim_item": "Smithing Template",
       "item.royalrealms.brightcore": "Brightcore",
       "gui.royalrealms.grid_overlay.label_empty": "You should",
+      "item.royalrealms.chisel": "Chisel",
       "painting.royalrealms.eva_freaky_bread.title": "Freaky Eva",
       "painting.royalrealms.nefarious.title": "Nefarious Creature",
       "item.royalrealms.player_item": "Player Item",
@@ -6356,16 +7016,19 @@
       "item.royalrealms.corrupted_blade": "§5Corrupted Blade",
       "item.royalrealms.music_disc_healing": "Music Disc",
       "death.attack.swoon.item": "%1$s was killed by %2$s using %3$s",
+      "block.royalrealms.blue_smooth_sandstone_stairs": "Blue Smooth Sandstone Stairs",
       "advancements.adrenaline_adv.descr": "Persist through your depleting adrenaline",
       "painting.royalrealms.jinx_friend.author": "EvaKrusader",
       "item.royalrealms.water_armor_boots": "Water Boots",
       "advancements.adrenaline_hard_adv.descr": "Explode from receiving too much damage during adrenaline",
       "advancements.black_knife_adv_50.title": "Roaring Knight",
       "block.royalrealms.biryllium_block": "Block of Biryllium",
+      "subtitles.critical_hit": "Critical Hit",
       "block.royalrealms.telosteel_block": "Block of Telosteel",
       "painting.royalrealms.bioluminescence.author": "Lilypad",
       "gui.royalrealms.lore_gui.SignUsername": "Sign with username?",
       "key.royalrealms.sparkle": "Sparkle",
+      "item_group.royalrealms.chastity_cages": "Chastity Cages",
       "item.royalrealms.telosteel_ingot": "Telosteel",
       "subtitles.record_7l011": "",
       "painting.royalrealms.eva_freaky_bread.author": "BreadFiend",
@@ -6389,13 +7052,14 @@
       "block.royalrealms.spectral_block": "Spectral Block",
       "painting.royalrealms.lantern.author": "Lilypad",
       "item.royalrealms.paper_copy_patent": "Sapling Patent",
+      "item.royalrealms.obsidian_nugget": "Obsidian Nugget",
       "painting.royalrealms.eva_freaky_link.title": "Freaky Eva",
       "biome.royalrealms.olympia": "Olympia",
       "advancements.microgrid_adv.descr": "Discover the Microgrid",
       "item.royalrealms.slot_ring": "Slot Head",
       "advancements.black_knife_adv_10.title": "Roaring",
       "block.royalrealms.starlite_block": "Block of Starlite",
-      "item.royalrealms.chastity_cage_black": "Chastity Cage Black",
+      "item.royalrealms.chastity_cage_black": "Black Chastity Cage",
       "subtitles.record_born": "",
       "painting.royalrealms.hq.title": "HQ",
       "painting.royalrealms.mist.author": "Lilypad",
@@ -6408,6 +7072,7 @@
       "enchantment.royalrealms.hot_touch": "Hot Touch",
       "painting.royalrealms.lactose.author": "Linkstar_",
       "painting.royalrealms.vitrail.title": "Vitrail",
+      "biome.royalrealms.hypatia": "Hypatia",
       "key.royalrealms.double_jump_keybind": "Double Jump Keybind",
       "painting.royalrealms.whore.title": "Whore",
       "painting.royalrealms.bazinga.author": "Sheldon Cooper",
@@ -6437,6 +7102,7 @@
       "painting.royalrealms.lexactose.author": "EvaKrusader",
       "advancements.black_knife_adv.title": "Black Knife",
       "item.royalrealms.music_disc_butterfly": "§2Music Disc",
+      "item.royalrealms.emerald_nugget": "Emerald Nugget",
       "item_group.royalrealms.baubles": "Baubles",
       "painting.royalrealms.midnight_sky.title": "Midnight Sky",
       "advancements.life_experience.title": "Life Experience",
@@ -6469,6 +7135,7 @@
       "item.royalrealms.music_disc_scarab.desc": "camiidae - scarab",
       "painting.royalrealms.lactose.title": "Lactose",
       "item.royalrealms.music_disc_black_knife.desc": "Toby Fox - Black Knife",
+      "block.royalrealms.blue_sandstone": "Blue Sandstone",
       "item.royalrealms.water_armor_chestplate": "Water Chestplate",
       "painting.royalrealms.confused.author": "Linkstar",
       "subtitles.record_dissolving_dark_clouds": "",
@@ -6509,10 +7176,6 @@
             "children": []
           },
           {
-            "name": "Knowledge",
-            "children": []
-          },
-          {
             "name": "Shadow Cloak",
             "children": []
           },
@@ -6532,6 +7195,10 @@
                 "children": []
               }
             ]
+          },
+          {
+            "name": "EnderCore",
+            "children": []
           }
         ]
       },
@@ -6664,6 +7331,10 @@
         "children": [
           {
             "name": "SpectralBlocks",
+            "children": []
+          },
+          {
+            "name": "BoomBlock",
             "children": []
           }
         ]

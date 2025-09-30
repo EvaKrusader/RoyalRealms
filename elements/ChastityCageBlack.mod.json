@@ -5,13 +5,13 @@
     "renderType": 0,
     "texture": "minecraft:birch_chest_boat",
     "customModelName": "Normal",
-    "name": "Chastity Cage Black",
+    "name": "Black Chastity Cage",
     "rarity": "COMMON",
     "slotType": "HEAD",
     "baubleModel": "Modelchastity_cage",
     "baubleModelTexture": "chastity_cage_test.png",
     "creativeTab": {
-      "value": "CUSTOM:Baubles"
+      "value": "CUSTOM:ChastityCages"
     },
     "stackSize": 1,
     "enchantability": 0,

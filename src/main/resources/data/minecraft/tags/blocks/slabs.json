@@ -1,6 +1,9 @@
 {
   "replace": false,
   "values": [
+    "royalrealms:blue_smooth_sandstone_slab",
+    "royalrealms:blue_cut_sandstone_slab",
+    "royalrealms:blue_sandstone_slab",
     "royalrealms:gridstone_tiles_slab",
     "royalrealms:gridstone_slab"
   ]

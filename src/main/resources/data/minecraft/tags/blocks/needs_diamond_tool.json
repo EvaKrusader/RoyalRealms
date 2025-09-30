@@ -1,6 +1,7 @@
 {
   "replace": false,
   "values": [
+    "royalrealms:long_tnt",
     "royalrealms:obsidian_glass",
     "royalrealms:telosteel_ore"
   ]

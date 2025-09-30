@@ -11,7 +11,7 @@ import net.minecraft.core.BlockPos;
 
 public class TelosteelOreBlock extends Block {
 	public TelosteelOreBlock() {
-		super(BlockBehaviour.Properties.of().instrument(NoteBlockInstrument.BASEDRUM).sound(SoundType.GILDED_BLACKSTONE).strength(3f, 5f).requiresCorrectToolForDrops().hasPostProcess((bs, br, bp) -> true).emissiveRendering((bs, br, bp) -> true));
+		super(BlockBehaviour.Properties.of().instrument(NoteBlockInstrument.BASEDRUM).sound(SoundType.GILDED_BLACKSTONE).strength(3f, 5f).requiresCorrectToolForDrops());
 	}
 
 	@Override

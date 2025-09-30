@@ -46,4 +46,5 @@ public class RoyalrealmsModSounds {
 	public static final RegistryObject<SoundEvent> RECORD_BUTTERFLY = REGISTRY.register("record_butterfly", () -> SoundEvent.createVariableRangeEvent(new ResourceLocation("royalrealms", "record_butterfly")));
 	public static final RegistryObject<SoundEvent> RECORD_TREEHOPPER = REGISTRY.register("record_treehopper", () -> SoundEvent.createVariableRangeEvent(new ResourceLocation("royalrealms", "record_treehopper")));
 	public static final RegistryObject<SoundEvent> RECORD_TORTOISE_BEETLE = REGISTRY.register("record_tortoise_beetle", () -> SoundEvent.createVariableRangeEvent(new ResourceLocation("royalrealms", "record_tortoise_beetle")));
+	public static final RegistryObject<SoundEvent> CRITICAL_HIT = REGISTRY.register("critical_hit", () -> SoundEvent.createVariableRangeEvent(new ResourceLocation("royalrealms", "critical_hit")));
 }

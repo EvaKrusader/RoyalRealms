@@ -85,6 +85,7 @@ public class RoyalrealmsModVariables {
 				clone.playerDoubleJumps = original.playerDoubleJumps;
 				clone.playerCanDoubleJump = original.playerCanDoubleJump;
 				clone.DoubleJumpLock = original.DoubleJumpLock;
+				clone.gridworldRandomOVL = original.gridworldRandomOVL;
 			}
 		}
 
@@ -265,6 +266,7 @@ public class RoyalrealmsModVariables {
 		public double playerDoubleJumps = 0;
 		public boolean playerCanDoubleJump = false;
 		public double DoubleJumpLock = 0;
+		public double gridworldRandomOVL = 0;
 
 		public void syncPlayerVariables(Entity entity) {
 			if (entity instanceof ServerPlayer serverPlayer)
@@ -285,6 +287,7 @@ public class RoyalrealmsModVariables {
 			nbt.putDouble("playerDoubleJumps", playerDoubleJumps);
 			nbt.putBoolean("playerCanDoubleJump", playerCanDoubleJump);
 			nbt.putDouble("DoubleJumpLock", DoubleJumpLock);
+			nbt.putDouble("gridworldRandomOVL", gridworldRandomOVL);
 			return nbt;
 		}
 
@@ -302,6 +305,7 @@ public class RoyalrealmsModVariables {
 			playerDoubleJumps = nbt.getDouble("playerDoubleJumps");
 			playerCanDoubleJump = nbt.getBoolean("playerCanDoubleJump");
 			DoubleJumpLock = nbt.getDouble("DoubleJumpLock");
+			gridworldRandomOVL = nbt.getDouble("gridworldRandomOVL");
 		}
 	}
 
@@ -338,6 +342,7 @@ public class RoyalrealmsModVariables {
 					variables.playerDoubleJumps = message.data.playerDoubleJumps;
 					variables.playerCanDoubleJump = message.data.playerCanDoubleJump;
 					variables.DoubleJumpLock = message.data.DoubleJumpLock;
+					variables.gridworldRandomOVL = message.data.gridworldRandomOVL;
 				}
 			});
 			context.setPacketHandled(true);

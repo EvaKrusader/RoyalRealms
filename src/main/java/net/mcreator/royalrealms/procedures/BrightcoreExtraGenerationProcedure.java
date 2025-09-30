@@ -15,7 +15,7 @@ public class BrightcoreExtraGenerationProcedure {
 		for (int index0 = 0; index0 < 2; index0++) {
 			sy = -1;
 			for (int index1 = 0; index1 < 2; index1++) {
-				sz = -3;
+				sz = -1;
 				for (int index2 = 0; index2 < 2; index2++) {
 					if ((world.getBlockState(BlockPos.containing(x + sx, y + sy, z + sz))).getBlock() == Blocks.LAVA) {
 						found = true;

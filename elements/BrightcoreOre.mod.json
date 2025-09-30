@@ -122,14 +122,18 @@
     "fluidCapacity": 8000,
     "fluidRestrictions": [],
     "generateFeature": true,
-    "restrictionBiomes": [],
+    "restrictionBiomes": [
+      {
+        "value": "#minecraft:is_nether"
+      }
+    ],
     "blocksToReplace": [
       {
         "value": "Blocks.BASALT"
       }
     ],
     "generationShape": "UNIFORM",
-    "frequencyPerChunks": 4,
+    "frequencyPerChunks": 16,
     "frequencyOnChunk": 4,
     "minGenerateHeight": 1,
     "maxGenerateHeight": 128

@@ -1,6 +1,8 @@
 {
   "replace": false,
   "values": [
+    "royalrealms:blue_smooth_sandstone_stairs",
+    "royalrealms:blue_sandstone_stairs",
     "royalrealms:gridstone_tiles_stairs",
     "royalrealms:gridstone_stairs"
   ]
