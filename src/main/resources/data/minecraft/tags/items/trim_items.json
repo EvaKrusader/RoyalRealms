@@ -2,6 +2,7 @@
   "replace": false,
   "values": [
     "royalrealms:lust_trim_item",
-    "royalrealms:weird_trim_item"
+    "royalrealms:weird_trim_item",
+    "royalrealms:halfsies_trim_item"
   ]
 }

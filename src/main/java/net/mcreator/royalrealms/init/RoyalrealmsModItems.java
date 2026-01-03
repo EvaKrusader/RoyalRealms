@@ -68,6 +68,7 @@ import net.mcreator.royalrealms.item.LustTrimItemItem;
 import net.mcreator.royalrealms.item.LoreItemItem;
 import net.mcreator.royalrealms.item.InvisibleInkItem;
 import net.mcreator.royalrealms.item.HoleSwitchItem;
+import net.mcreator.royalrealms.item.HalfsiesTrimItemItem;
 import net.mcreator.royalrealms.item.FluoriteNecklaceItem;
 import net.mcreator.royalrealms.item.FluoriteItem;
 import net.mcreator.royalrealms.item.FixHoleItem;
@@ -80,9 +81,6 @@ import net.mcreator.royalrealms.item.CursedSkullItem;
 import net.mcreator.royalrealms.item.CorruptedLiquidItem;
 import net.mcreator.royalrealms.item.CorruptedBladeItem;
 import net.mcreator.royalrealms.item.ChiselItem;
-import net.mcreator.royalrealms.item.ChastityCageIronItem;
-import net.mcreator.royalrealms.item.ChastityCageGoldItem;
-import net.mcreator.royalrealms.item.ChastityCageBlackItem;
 import net.mcreator.royalrealms.item.ByrilliumPureItem;
 import net.mcreator.royalrealms.item.BrightcoreItem;
 import net.mcreator.royalrealms.item.BlackKnifeItem;
@@ -140,14 +138,10 @@ public class RoyalrealmsModItems {
 	public static final RegistryObject<Item> FLUORITE_ORE = block(RoyalrealmsModBlocks.FLUORITE_ORE);
 	public static final RegistryObject<Item> FLUORITE_BLOCK = block(RoyalrealmsModBlocks.FLUORITE_BLOCK);
 	public static final RegistryObject<Item> FALL_BREAKER_CHARM = REGISTRY.register("fall_breaker_charm", () -> new FallBreakerCharmItem());
-	public static final RegistryObject<Item> WATER_ARMOR_HELMET = REGISTRY.register("water_armor_helmet", () -> new WaterArmorItem.Helmet());
-	public static final RegistryObject<Item> WATER_ARMOR_CHESTPLATE = REGISTRY.register("water_armor_chestplate", () -> new WaterArmorItem.Chestplate());
 	public static final RegistryObject<Item> WATER_ARMOR_LEGGINGS = REGISTRY.register("water_armor_leggings", () -> new WaterArmorItem.Leggings());
 	public static final RegistryObject<Item> WATER_ARMOR_BOOTS = REGISTRY.register("water_armor_boots", () -> new WaterArmorItem.Boots());
 	public static final RegistryObject<Item> WISHING_STAR = REGISTRY.register("wishing_star", () -> new WishingStarItem());
 	public static final RegistryObject<Item> PLAYER_ITEM = REGISTRY.register("player_item", () -> new PlayerItemItem());
-	public static final RegistryObject<Item> CHASTITY_CAGE_BLACK = REGISTRY.register("chastity_cage_black", () -> new ChastityCageBlackItem());
-	public static final RegistryObject<Item> CHASTITY_CAGE_GOLD = REGISTRY.register("chastity_cage_gold", () -> new ChastityCageGoldItem());
 	public static final RegistryObject<Item> HOLE_SWITCH = REGISTRY.register("hole_switch", () -> new HoleSwitchItem());
 	public static final RegistryObject<Item> BLACK_KNIFE = REGISTRY.register("black_knife", () -> new BlackKnifeItem());
 	public static final RegistryObject<Item> OBSIDIAN_GLASS = block(RoyalrealmsModBlocks.OBSIDIAN_GLASS);
@@ -206,7 +200,6 @@ public class RoyalrealmsModItems {
 	public static final RegistryObject<Item> SLOT_BELT = REGISTRY.register("slot_belt", () -> new SlotBeltItem());
 	public static final RegistryObject<Item> ENDER_CORE = REGISTRY.register("ender_core", () -> new EnderCoreItem());
 	public static final RegistryObject<Item> CHISEL = REGISTRY.register("chisel", () -> new ChiselItem());
-	public static final RegistryObject<Item> CHASTITY_CAGE_IRON = REGISTRY.register("chastity_cage_iron", () -> new ChastityCageIronItem());
 	public static final RegistryObject<Item> OBSIDIAN_NUGGET = REGISTRY.register("obsidian_nugget", () -> new ObsidianNuggetItem());
 	public static final RegistryObject<Item> EMERALD_NUGGET = REGISTRY.register("emerald_nugget", () -> new EmeraldNuggetItem());
 	public static final RegistryObject<Item> LONG_TNT = block(RoyalrealmsModBlocks.LONG_TNT);
@@ -221,6 +214,7 @@ public class RoyalrealmsModItems {
 	public static final RegistryObject<Item> BLUE_SMOOTH_SANDSTONE = block(RoyalrealmsModBlocks.BLUE_SMOOTH_SANDSTONE);
 	public static final RegistryObject<Item> BLUE_SMOOTH_SANDSTONE_STAIRS = block(RoyalrealmsModBlocks.BLUE_SMOOTH_SANDSTONE_STAIRS);
 	public static final RegistryObject<Item> BLUE_SMOOTH_SANDSTONE_SLAB = block(RoyalrealmsModBlocks.BLUE_SMOOTH_SANDSTONE_SLAB);
+	public static final RegistryObject<Item> HALFSIES_TRIM_ITEM = REGISTRY.register("halfsies_trim_item", () -> new HalfsiesTrimItemItem());
 
 	// Start of user code block custom items
 	// End of user code block custom items

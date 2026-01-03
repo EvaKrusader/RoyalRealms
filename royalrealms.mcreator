@@ -2145,9 +2145,7 @@
       "registry_name": "water_armor",
       "metadata": {
         "files": [
-          "src/main/resources/assets/royalrealms/models/item/water_armor_helmet.json",
           "src/main/resources/assets/royalrealms/models/item/water_armor_leggings.json",
-          "src/main/resources/assets/royalrealms/models/item/water_armor_chestplate.json",
           "src/main/java/net/mcreator/royalrealms/item/WaterArmorItem.java",
           "src/main/resources/assets/royalrealms/models/item/water_armor_boots.json"
         ]
@@ -2383,21 +2381,6 @@
       "path": "~/Items/PlayerItem"
     },
     {
-      "name": "ChastityCageBlack",
-      "type": "curiosbauble",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "chastity_cage_black",
-      "metadata": {
-        "files": [
-          "src/main/java/net/mcreator/royalrealms/item/ChastityCageBlackItem.java",
-          "src/main/java/net/mcreator/royalrealms/client/renderer/ChastityCageBlackRenderer.java",
-          "src/main/resources/assets/royalrealms/models/item/chastity_cage_black.json"
-        ]
-      },
-      "path": "~/Curio/Chastity Cage"
-    },
-    {
       "name": "Nefarious",
       "type": "painting",
       "compiles": true,
@@ -2440,21 +2423,6 @@
         "files": []
       },
       "path": "~/Paintings"
-    },
-    {
-      "name": "ChastityCageGold",
-      "type": "curiosbauble",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "chastity_cage_gold",
-      "metadata": {
-        "files": [
-          "src/main/java/net/mcreator/royalrealms/item/ChastityCageGoldItem.java",
-          "src/main/resources/assets/royalrealms/models/item/chastity_cage_gold.json",
-          "src/main/java/net/mcreator/royalrealms/client/renderer/ChastityCageGoldRenderer.java"
-        ]
-      },
-      "path": "~/Curio/Chastity Cage"
     },
     {
       "name": "SkullCurseEffectEffectStartedapplied",
@@ -3666,20 +3634,6 @@
         ]
       },
       "path": "~/Advancements"
-    },
-    {
-      "name": "GiveChastity",
-      "type": "procedure",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "give_chastity",
-      "metadata": {
-        "files": [
-          "src/main/java/net/mcreator/royalrealms/procedures/GiveChastityProcedure.java"
-        ],
-        "dependencies": []
-      },
-      "path": "~/Curio/Chastity Cage"
     },
     {
       "name": "WishingStarFriend",
@@ -5740,7 +5694,7 @@
           }
         ]
       },
-      "path": "~/Curio/Chastity Cage"
+      "path": "~/Curio/Chisel"
     },
     {
       "name": "Chisel",
@@ -5754,7 +5708,7 @@
           "src/main/java/net/mcreator/royalrealms/item/ChiselItem.java"
         ]
       },
-      "path": "~/Curio/Chastity Cage"
+      "path": "~/Curio/Chisel"
     },
     {
       "name": "ChiselRecipe",
@@ -5767,33 +5721,7 @@
           "src/main/resources/data/royalrealms/recipes/chisel_recipe.json"
         ]
       },
-      "path": "~/Curio/Chastity Cage"
-    },
-    {
-      "name": "ChastityCageIron",
-      "type": "curiosbauble",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "chastity_cage_iron",
-      "metadata": {
-        "files": [
-          "src/main/java/net/mcreator/royalrealms/client/renderer/ChastityCageIronRenderer.java",
-          "src/main/java/net/mcreator/royalrealms/item/ChastityCageIronItem.java",
-          "src/main/resources/assets/royalrealms/models/item/chastity_cage_iron.json"
-        ]
-      },
-      "path": "~/Curio/Chastity Cage"
-    },
-    {
-      "name": "ChastityCages",
-      "type": "tab",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "chastity_cages",
-      "metadata": {
-        "files": []
-      },
-      "path": "~/Curio/Chastity Cage"
+      "path": "~/Curio/Chisel"
     },
     {
       "name": "ObsidianNugget",
@@ -5807,7 +5735,7 @@
           "src/main/resources/assets/royalrealms/models/item/obsidian_nugget.json"
         ]
       },
-      "path": "~/Curio/Chastity Cage"
+      "path": "~/Curio/Chisel"
     },
     {
       "name": "EmeraldNugget",
@@ -5821,7 +5749,7 @@
           "src/main/java/net/mcreator/royalrealms/item/EmeraldNuggetItem.java"
         ]
       },
-      "path": "~/Curio/Chastity Cage"
+      "path": "~/Curio/Chisel"
     },
     {
       "name": "LongTnt",
@@ -6204,6 +6132,91 @@
           {
             "name": "entity",
             "type": "entity"
+          }
+        ]
+      },
+      "path": "~/Gridworld"
+    },
+    {
+      "name": "HalfsiesTrimItem",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "halfsies_trim_item",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/royalrealms/models/item/halfsies_trim_item.json",
+          "src/main/java/net/mcreator/royalrealms/item/HalfsiesTrimItemItem.java"
+        ]
+      },
+      "path": "~/Armor Trims"
+    },
+    {
+      "name": "Clarity",
+      "type": "potioneffect",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "clarity",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/royalrealms/potion/ClarityMobEffect.java"
+        ]
+      },
+      "path": "~/Effects/Clarity"
+    },
+    {
+      "name": "ExperienceAmuletSpecialInformation",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "experience_amulet_special_information",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/royalrealms/procedures/ExperienceAmuletSpecialInformationProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "itemstack",
+            "type": "itemstack"
+          },
+          {
+            "name": "tooltip",
+            "type": "tooltip"
+          }
+        ]
+      },
+      "path": "~/Curio"
+    },
+    {
+      "name": "EverLanternPlaceLight",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "ever_lantern_place_light",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/royalrealms/procedures/EverLanternPlaceLightProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
           },
           {
             "name": "world",
@@ -6211,7 +6224,7 @@
           }
         ]
       },
-      "path": "~/Gridworld"
+      "path": "~/Curio/EverLantern"
     }
   ],
   "variable_elements": [
@@ -6617,7 +6630,8 @@
     ],
     "ITEMS:minecraft:trim_items": [
       "CUSTOM:LustTrimItem",
-      "CUSTOM:WeirdTrimItem"
+      "CUSTOM:WeirdTrimItem",
+      "CUSTOM:HalfsiesTrimItem"
     ],
     "BLOCKS:minecraft:slabs": [
       "~CUSTOM:BlueSmoothSandstoneSlab",
@@ -6885,7 +6899,6 @@
       "block.royalrealms.blue_sand": "Blue Sand",
       "item.royalrealms.telosteel_armor_leggings": "Telosteel Leggings",
       "death.attack.swoon": "%1$s died",
-      "item.royalrealms.chastity_cage_iron": "Iron Chastity Cage",
       "painting.royalrealms.jinx.title": "Egg Ponderer",
       "subtitles.record_black_knife": "",
       "trim_pattern.royalrealms.weird_trim": "Weird Armor Trim",
@@ -6897,7 +6910,6 @@
       "painting.royalrealms.lcl.author": "Neon Genesis Evangelion",
       "subtitles.enderlink_boot_rare2": "Connection to Enderlink servers",
       "block.royalrealms.neonium_ore": "Neonium Ore",
-      "item.royalrealms.chastity_cage_gold": "Gold Chastity Cage",
       "gui.royalrealms.lore_gui.TimeDataMC": "Add time (game) ?",
       "painting.royalrealms.lexactose.title": "Lexactose",
       "painting.royalrealms.nefarious.author": "EvaKrusader",
@@ -6972,6 +6984,7 @@
       "block.royalrealms.blue_sandstone_slab": "Blue Sandstone Slab",
       "painting.royalrealms.town.author": "Lilypad",
       "painting.royalrealms.vitrail.author": "Lilypad",
+      "item.royalrealms.halfsies_trim_item": "Smithing Template",
       "item.royalrealms.starlite_dust": "Starlite",
       "painting.royalrealms.hq.author": "Linkstar",
       "gui.royalrealms.grid_overlay.label_without_emptying": "without emptying",
@@ -7028,7 +7041,6 @@
       "painting.royalrealms.bioluminescence.author": "Lilypad",
       "gui.royalrealms.lore_gui.SignUsername": "Sign with username?",
       "key.royalrealms.sparkle": "Sparkle",
-      "item_group.royalrealms.chastity_cages": "Chastity Cages",
       "item.royalrealms.telosteel_ingot": "Telosteel",
       "subtitles.record_7l011": "",
       "painting.royalrealms.eva_freaky_bread.author": "BreadFiend",
@@ -7059,7 +7071,6 @@
       "item.royalrealms.slot_ring": "Slot Head",
       "advancements.black_knife_adv_10.title": "Roaring",
       "block.royalrealms.starlite_block": "Block of Starlite",
-      "item.royalrealms.chastity_cage_black": "Black Chastity Cage",
       "subtitles.record_born": "",
       "painting.royalrealms.hq.title": "HQ",
       "painting.royalrealms.mist.author": "Lilypad",
@@ -7083,7 +7094,6 @@
       "item.royalrealms.music_disc_glowing_snow": "Music Disc",
       "subtitles.thunderstrike_warning": "",
       "item.royalrealms.music_disc_7l_011": "Music Disc",
-      "item.royalrealms.water_armor_helmet": "Water Helmet",
       "death.attack.adrenaline_damage.item": "%1$s was killed by %2$s using %3$s",
       "item.royalrealms.slot_head": "Slot Head",
       "block.royalrealms.tungsten_ore": "Tungsten Ore",
@@ -7136,7 +7146,6 @@
       "painting.royalrealms.lactose.title": "Lactose",
       "item.royalrealms.music_disc_black_knife.desc": "Toby Fox - Black Knife",
       "block.royalrealms.blue_sandstone": "Blue Sandstone",
-      "item.royalrealms.water_armor_chestplate": "Water Chestplate",
       "painting.royalrealms.confused.author": "Linkstar",
       "subtitles.record_dissolving_dark_clouds": "",
       "subtitles.record_uwah_so_temperate": "",
@@ -7147,6 +7156,7 @@
       "trim_material.royalrealms.experience_trim": "ExperienceTrim",
       "advancements.adrenaline_adv.title": "Adrenaline",
       "item.royalrealms.music_disc_tv_time.desc": "Toby Fox - It\u0027s TV Time!",
+      "effect.royalrealms.clarity": "Clarity",
       "item_group.royalrealms.music_discs": "Music Discs",
       "item.royalrealms.biryllium_refined": "Refined Birillium",
       "item.royalrealms.music_disc_scarab": "§2Music Disc"
@@ -7168,7 +7178,7 @@
         "name": "Curio",
         "children": [
           {
-            "name": "Chastity Cage",
+            "name": "Chisel",
             "children": []
           },
           {
@@ -7250,6 +7260,10 @@
           {
             "name": "Adrenaline",
             "children": []
+          },
+          {
+            "name": "Clarity",
+            "children": []
           }
         ]
       },
@@ -7305,6 +7319,14 @@
           },
           {
             "name": "TBD",
+            "children": []
+          },
+          {
+            "name": "Winter Paralysis",
+            "children": []
+          },
+          {
+            "name": "Petscop",
             "children": []
           }
         ]
@@ -7406,7 +7428,7 @@
   "workspaceSettings": {
     "modid": "royalrealms",
     "modName": "RoyalRealms",
-    "version": "1.0.0",
+    "version": "0.0.1",
     "author": "saver, MCreator",
     "websiteURL": "https://mcreator.net",
     "license": "Not specified",

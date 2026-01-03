@@ -60,28 +60,6 @@ public abstract class WaterArmorItem extends ArmorItem {
 		}, type, properties);
 	}
 
-	public static class Helmet extends WaterArmorItem {
-		public Helmet() {
-			super(ArmorItem.Type.HELMET, new Item.Properties());
-		}
-
-		@Override
-		public String getArmorTexture(ItemStack stack, Entity entity, EquipmentSlot slot, String type) {
-			return "royalrealms:textures/models/armor/water_layer_1.png";
-		}
-	}
-
-	public static class Chestplate extends WaterArmorItem {
-		public Chestplate() {
-			super(ArmorItem.Type.CHESTPLATE, new Item.Properties());
-		}
-
-		@Override
-		public String getArmorTexture(ItemStack stack, Entity entity, EquipmentSlot slot, String type) {
-			return "royalrealms:textures/models/armor/water_layer_1.png";
-		}
-	}
-
 	public static class Leggings extends WaterArmorItem {
 		public Leggings() {
 			super(ArmorItem.Type.LEGGINGS, new Item.Properties());

@@ -2,9 +2,9 @@
   "_fv": 66,
   "_type": "armor",
   "definition": {
-    "enableHelmet": true,
+    "enableHelmet": false,
     "textureHelmet": "water_helmet",
-    "enableBody": true,
+    "enableBody": false,
     "textureBody": "water_chestplate",
     "enableLeggings": true,
     "textureLeggings": "water_leggings",

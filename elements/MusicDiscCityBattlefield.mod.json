@@ -4,7 +4,7 @@
   "definition": {
     "name": "Music Disc",
     "rarity": "COMMON",
-    "texture": "music_disc_treehopper",
+    "texture": "music_disc_city_battlefield",
     "description": "haircuts for men - The City Is My battlefield",
     "creativeTabs": [
       {
@@ -23,7 +23,7 @@
     "music": {
       "value": "CUSTOM:enderlink_msg_rare"
     },
-    "lengthInTicks": 100,
+    "lengthInTicks": 4360,
     "analogOutput": 0
   }
 }

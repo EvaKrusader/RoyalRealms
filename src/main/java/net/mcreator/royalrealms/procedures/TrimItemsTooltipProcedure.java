@@ -8,6 +8,8 @@ import net.minecraftforge.api.distmarker.OnlyIn;
 import net.minecraftforge.api.distmarker.Dist;
 
 import net.minecraft.world.item.ItemStack;
+import net.minecraft.tags.ItemTags;
+import net.minecraft.resources.ResourceLocation;
 import net.minecraft.network.chat.Component;
 
 import net.mcreator.royalrealms.init.RoyalrealmsModItems;
@@ -35,6 +37,15 @@ public class TrimItemsTooltipProcedure {
 			tooltip.add(1, Component.literal("\u00A77Lust Armor Trim"));
 		} else if (itemstack.getItem() == RoyalrealmsModItems.WEIRD_TRIM_ITEM.get()) {
 			tooltip.add(1, Component.literal("\u00A77Weird Armor Trim"));
+		} else if (itemstack.getItem() == RoyalrealmsModItems.HALFSIES_TRIM_ITEM.get()) {
+			tooltip.add(1, Component.literal("\u00A77Halfsies Armor Trim"));
+		}
+		if (itemstack.is(ItemTags.create(new ResourceLocation("minecraft:trim_items")))) {
+			tooltip.add(Component.literal(""));
+			tooltip.add(Component.literal("\u00A77Applies to:"));
+			tooltip.add(Component.literal(" \u00A79Armor"));
+			tooltip.add(Component.literal("\u00A77Ingredients:"));
+			tooltip.add(Component.literal(" \u00A79Ingots & Crystals"));
 		}
 	}
 }

@@ -29,10 +29,7 @@
     "addSlot": false,
     "damageVsEntity": 0.0,
     "specialInformation": {
-      "fixedValue": [
-        "Prevents death by channeling your experience into health ",
-        "[Adds 1 heart in exchange for 5 XP levels]"
-      ]
+      "fixedValue": []
     },
     "hasGlow": false,
     "customProperties": {},

@@ -21,14 +21,6 @@ import net.mcreator.royalrealms.RoyalrealmsMod;
 @Mod.EventBusSubscriber(bus = Mod.EventBusSubscriber.Bus.MOD)
 public class RoyalrealmsModTabs {
 	public static final DeferredRegister<CreativeModeTab> REGISTRY = DeferredRegister.create(Registries.CREATIVE_MODE_TAB, RoyalrealmsMod.MODID);
-	public static final RegistryObject<CreativeModeTab> CHASTITY_CAGES = REGISTRY.register("chastity_cages",
-			() -> CreativeModeTab.builder().title(Component.translatable("item_group.royalrealms.chastity_cages")).icon(() -> new ItemStack(RoyalrealmsModItems.CHASTITY_CAGE_BLACK.get())).displayItems((parameters, tabData) -> {
-				tabData.accept(RoyalrealmsModItems.CHASTITY_CAGE_BLACK.get());
-				tabData.accept(RoyalrealmsModItems.CHASTITY_CAGE_GOLD.get());
-				tabData.accept(RoyalrealmsModItems.CHASTITY_CAGE_IRON.get());
-			})
-
-					.build());
 	public static final RegistryObject<CreativeModeTab> GRIDWORLD_TAB = REGISTRY.register("gridworld_tab",
 			() -> CreativeModeTab.builder().title(Component.translatable("item_group.royalrealms.gridworld_tab")).icon(() -> new ItemStack(RoyalrealmsModBlocks.GRIDSTONE.get())).displayItems((parameters, tabData) -> {
 				tabData.accept(RoyalrealmsModBlocks.GRIDSTONE.get().asItem());
@@ -47,6 +39,18 @@ public class RoyalrealmsModTabs {
 				tabData.accept(RoyalrealmsModBlocks.GRIDSTONE_BLOCK_TILE.get().asItem());
 				tabData.accept(RoyalrealmsModItems.CORRUPTED_BLADE.get());
 				tabData.accept(RoyalrealmsModItems.CORRUPTED_LIQUID_BUCKET.get());
+			})
+
+					.build());
+	public static final RegistryObject<CreativeModeTab> BAUBLES = REGISTRY.register("baubles",
+			() -> CreativeModeTab.builder().title(Component.translatable("item_group.royalrealms.baubles")).icon(() -> new ItemStack(RoyalrealmsModItems.LORE_ITEM.get())).displayItems((parameters, tabData) -> {
+				tabData.accept(RoyalrealmsModItems.EXPERIENCE_AMULET.get());
+				tabData.accept(RoyalrealmsModItems.FLUORITE_NECKLACE.get());
+				tabData.accept(RoyalrealmsModItems.CURSED_SKULL.get());
+				tabData.accept(RoyalrealmsModItems.FALL_BREAKER_CHARM.get());
+				tabData.accept(RoyalrealmsModItems.INVISIBLE_CLOAK.get());
+				tabData.accept(RoyalrealmsModItems.ETERNAL_LANTERN.get());
+				tabData.accept(RoyalrealmsModItems.SMALL_WINGS.get());
 			})
 
 					.build());
@@ -83,18 +87,6 @@ public class RoyalrealmsModTabs {
 				tabData.accept(RoyalrealmsModItems.MUSIC_DISC_TORTOISE_BEETLE.get());
 				tabData.accept(RoyalrealmsModItems.MUSIC_DISC_CITY_BATTLEFIELD.get());
 			}).withSearchBar().build());
-	public static final RegistryObject<CreativeModeTab> BAUBLES = REGISTRY.register("baubles",
-			() -> CreativeModeTab.builder().title(Component.translatable("item_group.royalrealms.baubles")).icon(() -> new ItemStack(RoyalrealmsModItems.LORE_ITEM.get())).displayItems((parameters, tabData) -> {
-				tabData.accept(RoyalrealmsModItems.EXPERIENCE_AMULET.get());
-				tabData.accept(RoyalrealmsModItems.FLUORITE_NECKLACE.get());
-				tabData.accept(RoyalrealmsModItems.CURSED_SKULL.get());
-				tabData.accept(RoyalrealmsModItems.FALL_BREAKER_CHARM.get());
-				tabData.accept(RoyalrealmsModItems.INVISIBLE_CLOAK.get());
-				tabData.accept(RoyalrealmsModItems.ETERNAL_LANTERN.get());
-				tabData.accept(RoyalrealmsModItems.SMALL_WINGS.get());
-			})
-
-					.build());
 
 	@SubscribeEvent
 	public static void buildTabContentsVanilla(BuildCreativeModeTabContentsEvent tabData) {
@@ -134,8 +126,6 @@ public class RoyalrealmsModTabs {
 			tabData.accept(RoyalrealmsModItems.TELOSTEEL_ARMOR_CHESTPLATE.get());
 			tabData.accept(RoyalrealmsModItems.TELOSTEEL_ARMOR_LEGGINGS.get());
 			tabData.accept(RoyalrealmsModItems.TELOSTEEL_ARMOR_BOOTS.get());
-			tabData.accept(RoyalrealmsModItems.WATER_ARMOR_HELMET.get());
-			tabData.accept(RoyalrealmsModItems.WATER_ARMOR_CHESTPLATE.get());
 			tabData.accept(RoyalrealmsModItems.WATER_ARMOR_LEGGINGS.get());
 			tabData.accept(RoyalrealmsModItems.WATER_ARMOR_BOOTS.get());
 			tabData.accept(RoyalrealmsModItems.BIRYLLIUM_ARMOR_BOOTS.get());
@@ -157,6 +147,7 @@ public class RoyalrealmsModTabs {
 			tabData.accept(RoyalrealmsModItems.LORE_ITEM.get());
 			tabData.accept(RoyalrealmsModItems.OBSIDIAN_NUGGET.get());
 			tabData.accept(RoyalrealmsModItems.EMERALD_NUGGET.get());
+			tabData.accept(RoyalrealmsModItems.HALFSIES_TRIM_ITEM.get());
 		} else if (tabData.getTabKey() == CreativeModeTabs.NATURAL_BLOCKS) {
 			tabData.accept(RoyalrealmsModBlocks.TELOSTEEL_ORE.get().asItem());
 			tabData.accept(RoyalrealmsModBlocks.STARLITE_ORE.get().asItem());

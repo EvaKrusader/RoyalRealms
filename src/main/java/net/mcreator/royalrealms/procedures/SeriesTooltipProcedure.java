@@ -37,5 +37,21 @@ public class SeriesTooltipProcedure {
 		if (itemstack.is(ItemTags.create(new ResourceLocation("minecraft:series_bug_music")))) {
 			tooltip.add(Component.literal("Part of the \"music for bugs\" series"));
 		}
+		if (itemstack.is(ItemTags.create(new ResourceLocation("minecraft:series_computer_trilogy")))) {
+			tooltip.add(Component.literal("Part of the \"Computer\" series"));
+			if (itemstack.is(ItemTags.create(new ResourceLocation("minecraft:series_computer_death")))) {
+				tooltip.add(Component.literal("Part of the \"Computer Death\" series"));
+			} else if (itemstack.is(ItemTags.create(new ResourceLocation("minecraft:series_computer_decay")))) {
+				tooltip.add(Component.literal("Part of the \"Computer Decay\" series"));
+			} else if (itemstack.is(ItemTags.create(new ResourceLocation("minecraft:series_computer_afterlife")))) {
+				tooltip.add(Component.literal("Part of the \"Computer Afterlife\" series"));
+			}
+		}
+		if (itemstack.is(ItemTags.create(new ResourceLocation("minecraft:series_vacant_places")))) {
+			tooltip.add(Component.literal("Part of the \"Vacant Places\" series"));
+		}
+		if (itemstack.is(ItemTags.create(new ResourceLocation("minecraft:series_petscop")))) {
+			tooltip.add(Component.literal("Part of the \"Petscop\" series"));
+		}
 	}
 }
